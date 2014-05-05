@@ -40,3 +40,17 @@ You can specify the subset of data to select when the interactive animation is f
 ```r
 first=list(year=1975, country="United States")
 ```
+
+## scale_size_animint to specify size in pixels
+consider https://github.com/tdhock/animint/blob/master/examples/gg2animint.R
+```r
+ggplot()+
+  geom_point(aes(fertility.rate, life.expectancy, clickSelects=country,
+                 showSelected=year, colour=region, size=population),
+             data=WorldBank)+
+  geom_text(aes(fertility.rate, life.expectancy, label=country,
+                showSelected=country, showSelected2=year),
+            data=WorldBank)+
+  make_text(WorldBank, 5, 80, "year")+
+  scale_size_animint(pixel.range=c(2,20), breaks=10^(4:9))
+```
