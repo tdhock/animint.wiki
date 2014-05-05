@@ -4,3 +4,22 @@ http://bost.ocks.org/mike/constancy/
 - A simple data set where this is necessary is the World Bank data https://github.com/tdhock/animint/blob/master/examples/WorldBank.R
 - A more complicated real data set where this is necessary:
 https://github.com/tdhock/animint-examples/blob/master/examples/chip.seq.R
+
+# Use chunk_vars=c("var1", "var2") to specify how much data to load at a time
+The gg2animint compiler will break up the data to plot in each geom into chunks of data. A chunk of data is a subset corresponding to unique value(s) of showSelected variable(s).
+- This is useful for large data sets, so you only need to download the subset of data that is necessary for the current display.
+- animint will choose a default value of chunk_vars, so you should only need to specify it when your plot is displaying a large data set that is loading slowly.
+- For example, consider https://github.com/tdhock/animint-examples/blob/master/examples/chip.seq.R
+```r
+geom_ribbon(aes(mid.norm, ymin=min.prob, ymax=max.prob,
+                showSelected=sample1,
+                showSelected2=sample2,
+                showSelected3=complexity.i,
+                showSelected4=set.name),
+            chunk_vars=c("sample1","sample2","complexity.i","set.name"),
+            data=chip.seq$probability, color="blue")
+```
+The chip.seq$probability data set has 1250000 rows:
+- if chunk_vars is as above, then the data is broken up into 1250 chunks, 1 for each unique combination of the sample1, sample2, complexity.i, set.name variables. The first chunk of 1000 rows is downloaded and plotted after only about 4 seconds. After clicking to update the plot, downloading and plotting a new chunk of 1000 rows takes under 1 second.
+- if chunk_vars="sample1" then the data is broken up into 7 chunks, 1 for each unique value of the sample1 variable.
+- if chunk_vars=NA then the data is not split, and there is just 1 chunk. Downloading all these data is very slow: you have to wait about 60 seconds before the plot is drawn.
