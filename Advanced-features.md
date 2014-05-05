@@ -34,3 +34,9 @@ ggplot()+
            data=WorldBank, stat="identity", position="identity")+
   coord_flip()
 ```
+
+## Specify the first selection with option first=list(variable=value)
+You can specify the subset of data to select when the interactive animation is first rendered. For example, consider https://github.com/tdhock/animint/blob/master/examples/WorldBank.R
+```r
+first=list(year=1975, country="United States")
+```
