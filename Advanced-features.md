@@ -1,11 +1,11 @@
-# Use aes(key=variable) for constancy in smooth transition durations
+## Use aes(key=variable) for constancy in smooth transition durations
 By default animint will not use smooth transitions, but you can turn this on for e.g. a duration of 2 seconds for all the geoms with showSelected=year, by writing an option duration=list(year=2000). When there are not the same number of geoms drawn in each frame, you should specify aes(key=variable) to ensure constancy in transitions:
 http://bost.ocks.org/mike/constancy/ 
 - A simple data set where this is necessary is the World Bank data https://github.com/tdhock/animint/blob/master/examples/WorldBank.R
 - A more complicated real data set where this is necessary:
 https://github.com/tdhock/animint-examples/blob/master/examples/chip.seq.R
 
-# Use chunk_vars=c("var1", "var2") to specify how much data to load at a time
+## Use chunk_vars=c("var1", "var2") to specify how much data to load at a time
 The gg2animint compiler will break up the data to plot in each geom into chunks of data. A chunk of data is a subset corresponding to unique value(s) of showSelected variable(s).
 - This is useful for large data sets, so you only need to download the subset of data that is necessary for the current display.
 - animint will choose a default value of chunk_vars, so you should only need to specify it when your plot is displaying a large data set that is loading slowly.
@@ -24,7 +24,7 @@ The chip.seq$probability data set has 1250000 rows:
 - if chunk_vars="sample1" then the data is broken up into 7 chunks, 1 for each unique value of the sample1 variable.
 - if chunk_vars=NA then the data is not split, and there is just 1 chunk. Downloading all these data is very slow: you have to wait about 60 seconds before the plot is drawn.
 
-# ggplot-specific options e.g. theme_animint(width=500)
+## ggplot-specific options e.g. theme_animint(width=500)
 In animint, an interactive animation is defined as a list of ggplots. For ggplot-specific options, you can use theme_animint(). For example, consider https://github.com/tdhock/animint/blob/master/examples/WorldBank.R
 ```r
 ggplot()+
