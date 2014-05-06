@@ -37,5 +37,14 @@ The "plot" object is where you can see a copy of the plot meta-data, and all the
 - Widgets is a map containing non-data non-plot user interface Widgets.
   - loading is the download status table.
   - there eventually should be other stuff here when we implement drop-down menus for each selector.
-
-fooa
+- Selectors is a map from selector variable names to a map of
+  - selected is the currently selected value.
+  - geoms is an array of geom names to update after the value of this selector changes.
+- SVGs is a map from geom names to SVG elements -- why don't we put this under Geoms? Because they are necessary in the beginning when the plot is constructed.
+- Plots is a map from plot names to a map of plot-specific data:
+  - axis is a map of data used to draw the axes.
+  - geoms is an array of geom names used in this plot.
+  - legend is a map from legend name to a map of data used to draw that legend.
+  - options is a map of plot-specific options e.g. {"width":300}.
+  - title is a string, the title to display above the plot.
+- element is the HTML element to which we add all the animint plot elements. Usually this is a div.
