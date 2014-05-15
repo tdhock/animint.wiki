@@ -7,6 +7,7 @@ Most of the code in inst/htmljs/animint.js is under the main animint(to_select, 
 - json_file is the plot.json meta-data file that is written by the [compiler](Compiler details).
 
 This should make it easy to include several interactive animations on the same web page. For example if you have an Rmd file with 2 interactive animations it should generate html code such as
+
 ```html
 <div id="plot1"> </div>
 <script>
@@ -18,11 +19,20 @@ This should make it easy to include several interactive animations on the same w
   var plot2 = new animint("#plot2","plot2/plot.json");
 </script>
 ```
+
 I haven't tried this yet but it should not be too hard to implement. It is on the [TODO](https://github.com/tdhock/animint/blob/master/NEWS) list as OUTPUT: animint2knitr(L).
 
-### geom-specific code.
+### plot initialization and update code
 
-### grouped geoms like lines/ribbons.
+The first thing that the JavaScript code does is download the json meta-data file with d3.json(json_file). After the download completes, we call add_plot, add_legend, add_selector, add_geom for each of those objects.
+- add_geom sets up the geom in Geoms and then calls update_geom.
+- update_geom downloads the selected chunk of data or looks it up in chunks if it has already been downloaded. Then it calls draw_geom.
+
+### geom-specific code
+
+All the geom-specific code is located in draw_geom. So if you want to implement a new geom then most likely you just need to add something to draw_geom. There are really 2 types of geoms
+- the data for most geoms are bound directly to corresponding SVG elements, like geom_point -> <svg:circle>, geom_rect -> <svg:rect>.
+- geoms which become <svg:path>, like ribbons and lines. These have a group aesthetic in ggplot2 and we actually do a D3 data-bind of some path elements to some "fake" data, one for each group. All of the data goes into the "d" attribute.
 
 ## Logic behind chunk downloading
 
