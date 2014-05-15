@@ -1,9 +1,28 @@
 ## JavaScript code organization
 
-TODO explain
-- geom-specific code.
-- grouped geoms like lines/ribbons.
-- animint() function.
+### animint()
+
+Most of the code in inst/htmljs/animint.js is under the main animint(to_select, json_file) function:
+- to_select is a selector string that will be passed to [d3.select](https://github.com/mbostock/d3/wiki/Selections#d3_select). It defines where the plot will appear on the web page. For example I usually have just one <div id="plot"> so I write animint("#plot","plot.json") in inst/htmljs/index.html.
+- json_file is the plot.json meta-data file that is written by the [compiler](Compiler details).
+
+This should make it easy to include several interactive animations on the same web page. For example if you have an Rmd file with 2 interactive animations it should generate html code such as
+```html
+<div id="plot1"> </div>
+<script>
+  var plot = new animint("#plot1","plot1/plot.json");
+</script>
+
+<div id="plot2"> </div>
+<script>
+  var plot = new animint("#plot2","plot2/plot.json");
+</script>
+```
+I haven't tried this yet but it should not be too hard to implement. It is on the [TODO](https://github.com/tdhock/animint/blob/master/NEWS) list as OUTPUT: animint2knitr(L).
+
+### geom-specific code.
+
+### grouped geoms like lines/ribbons.
 
 ## Logic behind chunk downloading
 
