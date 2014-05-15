@@ -1,3 +1,10 @@
+## JavaScript code organization
+
+TODO explain
+- geom-specific code.
+- grouped geoms like lines/ribbons.
+- animint() function.
+
 ## Firebug
 
 Use FireFox with FireBug to debug the animint.js JavaScript code. 
