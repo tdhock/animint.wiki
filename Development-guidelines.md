@@ -8,7 +8,7 @@ Susan VanderPlas and Toby Dylan Hocking wrote an [8-page conference paper](https
 
 ## TODOs
 
-They are listed in the top of the [NEWS](https://github.com/tdhock/animint/blob/master/NEWS) file. They are categorized:
+If you would like to contribute to animint, please read the TODO list at top of the [NEWS](https://github.com/tdhock/animint/blob/master/NEWS) file. They are categorized:
 
 - BUG: things which used to work but have stopped working. Tests should be added to prevent these. For example at one point in 2013, animint rendered the correct number of legend entries for the WorldBank viz, but in the beginning of 2014 animint rendered too many legend entries. 
 - GGPLOT: things which ggplot2 supports but animint does not yet support. For example facets, coord_equal.
