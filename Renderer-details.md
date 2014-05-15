@@ -5,6 +5,12 @@ TODO explain
 - grouped geoms like lines/ribbons.
 - animint() function.
 
+## Logic behind chunk downloading
+
+The animint renderer starts by downloading the plot.json meta-data file. Once it has loaded, it will start downloading the data for the first selection.
+- For animations, the data for the next animation frames will be downloaded transparently in the background, until all the data has been downloaded. This helps make the animation smooth (animation can be choppy if you have to wait for a download for each animation frame).
+- For non-animated plots, animint.js only downloads the data required to show the selection onscreen. This means that for very large data sets you will probably never have to download all the chunks, since you probably will not look at all the data subsets.
+
 ## Firebug
 
 Use FireFox with FireBug to debug the animint.js JavaScript code. 
