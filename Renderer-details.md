@@ -90,3 +90,13 @@ The "plot" object is where you can see a copy of the plot meta-data, and all the
   - options is a map of plot-specific options e.g. {"width":300}.
   - title is a string, the title to display above the plot.
 - element is the HTML element to which we add all the animint plot elements. Usually this is a div.
+
+## Analysis of downloading times
+
+You can do this via right click - Inspect Element - Network in Firefox.
+
+![firefox inspect animint](https://raw.githubusercontent.com/tdhock/animint-docs/master/screenshot-firefox-inspect.png)
+
+You can also do this in Chrome - right click - Inspect Element - Network.
+
+![chrome inspect animint](https://raw.githubusercontent.com/tdhock/animint-docs/master/screenshot-chrome.png)
