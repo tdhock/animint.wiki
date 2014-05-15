@@ -1,4 +1,3 @@
-
 ## Firebug
 
 Use FireFox with FireBug to debug the animint.js JavaScript code. 
