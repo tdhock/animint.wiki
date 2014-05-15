@@ -10,12 +10,12 @@ This should make it easy to include several interactive animations on the same w
 ```html
 <div id="plot1"> </div>
 <script>
-  var plot = new animint("#plot1","plot1/plot.json");
+  var plot1 = new animint("#plot1","plot1/plot.json");
 </script>
 
 <div id="plot2"> </div>
 <script>
-  var plot = new animint("#plot2","plot2/plot.json");
+  var plot2 = new animint("#plot2","plot2/plot.json");
 </script>
 ```
 I haven't tried this yet but it should not be too hard to implement. It is on the [TODO](https://github.com/tdhock/animint/blob/master/NEWS) list as OUTPUT: animint2knitr(L).
