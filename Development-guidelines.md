@@ -20,6 +20,6 @@ If you would like to contribute to animint, please read the TODO list at top of 
 
 ## Detailed discussion of package design
 
-There are two main components to the animint system, which have separate wiki pages that explain their details:
-- The [compiler](Compiler_details) is written in R code.
-- The [renderer](Renderer_details) is written in JavaScript code.
+Before contributing to animint, you should first read about its design. There are two main components, which have separate wiki pages that explain their details:
+- The [compiler](Compiler details) is written in R code.
+- The [renderer](Renderer details) is written in JavaScript code.
