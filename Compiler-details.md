@@ -7,7 +7,7 @@ The main function is gg2animint which is called on a list of ggplots and options
   - for every layer/geom we call saveLayer:
     - it assigns each layer a unique integer ID in meta$geom.count.
     - it contains some geom-specific code for converting the ggplot_build data.frame to a TSV file to read in JavaScript/D3.
-    - it breaks the data into "chunks" which are separate TSV files that roughly correspond to subsets of data that will be shown onscreen at the same time (not always true, sometimes the TSV file has data for several subsets that will be shown onscreen at different times). Refer to [Renderer details](https://github.com/tdhock/animint/wiki/Renderer%20details#the-dom-tab) for more information about chunks.
+    - it breaks the data into "chunks" which are separate TSV files that roughly correspond to subsets of data that will be shown onscreen at the same time (not always true, sometimes the TSV file has data for several subsets that will be shown onscreen at different times). Refer to [chunk_order on the renderer details page](https://github.com/tdhock/animint/wiki/Renderer%20details#the-dom-tab) for more information about chunks.
     - it calls the recursive function saveChunks which saves a TSV file for every chunk.
   - after all the layers in this plot have been processed, we make links from one layer/geom to the next in order to later preserve drawing order in multi-layer plots.
   - the final job of parsePlot is to extract plot-specific themes/options such as plot labels specified via xlab("axes label") and width in pixels specified via theme_animint(width=200).
