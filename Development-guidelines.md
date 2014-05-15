@@ -23,3 +23,36 @@ If you would like to contribute to animint, please read the TODO list at top of 
 Before contributing to animint, you should first read about its design. There are two main components, which have separate wiki pages that explain their details:
 - The [compiler](Compiler details) is written in R code.
 - The [renderer](Renderer details) is written in JavaScript code.
+
+## Testing the package
+
+After contributing code, you should write a test in tests/testthat using [testthat](http://adv-r.had.co.nz/Testing.html). Then you should run the following R code in the animint package directory to run the package tests
+
+```r
+library(testthat)
+library(animint)
+auto_test("R", "tests/testthat")
+```
+
+As of 15 May 2014, there are many tests that do not pass, with errors such as
+
+```
+  h. Failure(@test-text.R#20): text may contain commas and parentheses -----------
+  html does not match 'Yemen, Rep.'. Actual value: "TODO: figure out how to run the JavaScript in html.file outside a web browser"
+  
+  i. Failure(@test-text.R#21): text may contain commas and parentheses -----------
+  html does not match 'Virgin Islands (U.S.)'. Actual value: "TODO: figure out how to run the JavaScript in html.file outside a web browser"
+```
+
+These errors result from test code that assumes the existence of animint2HTML(), such as
+
+```r
+test_that("text may contain commas and parentheses", {
+  html <- animint2HTML(viz)
+  expect_match(html, "Bahamas, The")
+  expect_match(html, "Yemen, Rep.")
+  expect_match(html, "Virgin Islands (U.S.)")
+})
+```
+
+Since animint2HTML is currently implemented with just a stub that returns a constant text string, these errors can be safely ignored. Eventually we should use node or some other JavaScript engine to implement the applyJS function in tests.R so these tests will pass (see links in NEWS file).
