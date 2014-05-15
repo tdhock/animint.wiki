@@ -3,7 +3,7 @@
 ### animint()
 
 Most of the code in inst/htmljs/animint.js is under the main animint(to_select, json_file) function:
-- to_select is a selector string that will be passed to [d3.select](https://github.com/mbostock/d3/wiki/Selections#d3_select). It defines where the plot will appear on the web page. For example I usually have just one <div id="plot"> so I write animint("#plot","plot.json") in inst/htmljs/index.html.
+- to_select is a selector string that will be passed to [d3.select](https://github.com/mbostock/d3/wiki/Selections#d3_select). It defines where the plot will appear on the web page. For example I usually have just one div id="plot" so I write animint("#plot","plot.json") in inst/htmljs/index.html.
 - json_file is the plot.json meta-data file that is written by the [compiler](Compiler details).
 
 This should make it easy to include several interactive animations on the same web page. For example if you have an Rmd file with 2 interactive animations it should generate html code such as
@@ -31,8 +31,8 @@ The first thing that the JavaScript code does is download the json meta-data fil
 ### geom-specific code
 
 All the geom-specific code is located in draw_geom. So if you want to implement a new geom then most likely you just need to add something to draw_geom. There are really 2 types of geoms
-- the data for most geoms are bound directly to corresponding SVG elements, like geom_point -> <svg:circle>, geom_rect -> <svg:rect>.
-- geoms which become <svg:path>, like ribbons and lines. These have a group aesthetic in ggplot2 and we actually do a D3 data-bind of some path elements to some "fake" data, one for each group. All of the data goes into the "d" attribute.
+- the data for most geoms are bound directly to corresponding SVG elements, like geom_point -> svg:circle, geom_rect -> svg:rect.
+- geoms which become svg:path, like ribbons and lines. These have a group aesthetic in ggplot2 and we actually do a D3 data-bind of some path elements to some "fake" data, one for each group. All of the data goes into the "d" attribute.
 
 ## Logic behind chunk downloading
 
