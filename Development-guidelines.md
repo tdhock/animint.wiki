@@ -24,6 +24,14 @@ Before contributing to animint, you should first read about its design. There ar
 - The [compiler](Compiler details) is written in R code.
 - The [renderer](Renderer details) is written in JavaScript code.
 
+## Documenting the package
+
+We use roxygen2, so before checking or testing the package please run
+
+```r
+devtools::document(clean = FALSE)
+```
+
 ## Testing the package
 
 After contributing code, you should write a test in tests/testthat using [testthat](http://adv-r.had.co.nz/Testing.html). Then you should run the following R code in the animint package directory to run the package tests
