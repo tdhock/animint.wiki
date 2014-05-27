@@ -1,3 +1,24 @@
-## Compiler 
+## Testing overview
 
-## Renderer
+Tests are designed to return informative messages in the case of failure (using the [testthat](http://adv-r.had.co.nz/Testing.html) testing framework). To understand these messages, one should have a high level understanding of what these tests are doing. Roughly speaking, tests are designed to verify that both the [compiler](https://github.com/tdhock/animint/wiki/Compiler-details) and [renderer](https://github.com/tdhock/animint/wiki/Renderer-details) work as intended. 
+
+Testing is relatively easy on the compiler side as we simply check whether the list returned by gg2anmint contains what we expect. To test the renderer, we have to check whether the [DOM](http://en.wikipedia.org/wiki/Document_Object_Model) contains what we expect. To automate this process within R, we make use of a few tools. First, the [servr package](https://github.com/yihui/servr) creates a local file server running in a separate R session which serves various files created during the test (this extra session is killed once the tests are done running). Second, the [RSelenium package](https://github.com/johndharrison/RSelenium/) runs a [selenium server](http://docs.seleniumhq.org/) which allows us to perform [headless browser](http://blog.arhg.net/2009/10/what-is-headless-browser.html) testing of the DOM. A **selenium server must be installed on your machine in order to run tests!, so you should run `RSelenium::checkForServer()` before performing tests!**
+
+## Running tests
+
+Tests are located [here](https://github.com/tdhock/animint/tree/master/tests) and can be run in at least two different ways:
+
+```s
+devtools::check('path/to/animint')
+```
+
+Since `R CMD check` can take a while, you could also run tests by doing
+
+```s
+devtools::install('path/to/animint') # First install any changes you've made
+setwd(system.file("tests", package = "animint"))
+for (i in list.files()){
+  print(paste("Running:", i))
+  source(system.file("tests", i, package = "animint"))
+}
+```
