@@ -11,8 +11,8 @@ The main function is animint2dir (gg2animint is deprecated since 2 June 2014) wh
     - it calls the recursive function saveChunks which saves a TSV file for every chunk.
   - after all the layers in this plot have been processed, we make links from one layer/geom to the next in order to later preserve drawing order in multi-layer plots.
   - the final job of parsePlot is to extract plot-specific themes/options such as plot labels specified via xlab("axes label") and width in pixels specified via theme_animint(width=200).
-- After calling parsePlot on every ggplot, gg2animint analyzes the plots and options to determine if the plot is animated, the first selection, etc.
-- The final job of gg2animint is to save the plot.json meta-data file. It contains all of the data about variable names, chunks, legends, geom types, selectors, etc. But it contains none of the actual data to plot (those data were already saved in TSV files for each chunk).
+- After calling parsePlot on every ggplot, animint2dir analyzes the plots and options to determine if the plot is animated, the first selection, etc.
+- The final job of animint2dir is to save the plot.json meta-data file. It contains all of the data about variable names, chunks, legends, geom types, selectors, etc. But it contains none of the actual data to plot (those data were already saved in TSV files for each chunk).
 
 ## Logic behind separating data into chunks
 
