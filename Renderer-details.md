@@ -66,7 +66,7 @@ The "plot" object is where you can see a copy of the plot meta-data, and all the
 - Selectors is a map from selector variable names to a map of
   - selected is the currently selected value.
   - geoms is an array of geom names to update after the value of this selector changes.
-- SVGs is a map from geom names to SVG elements -- why don't we put this under Geoms? Because they are necessary in the beginning when the plot is constructed.
+- SVGs is a map from geom names to SVG elements. When the plot is first rendered, we first call add_plot for every ggplot, and create an SVG element that each geom will draw on. Why don't we just create Geoms[geom_name].svg instead? Because add_geom is called after add_plot!
 - Plots is a map from plot names to a map of plot-specific data:
   - axis is a map of data used to draw the axes.
   - geoms is an array of geom names used in this plot.
