@@ -19,6 +19,8 @@ devtools::install('path/to/animint') # First install any changes you've made
 source(system.file("tests", "testthat", package = "animint"))
 ```
 
+or run all tests via
+
 ```s
 devtools::install('path/to/animint') # First install any changes you've made
 setwd(system.file("tests", package = "animint"))
