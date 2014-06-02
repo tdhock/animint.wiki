@@ -16,21 +16,6 @@ Since `R CMD check` can take a while, you could also run just the testthat tests
 
 ```s
 devtools::install('~/R/animint') # path to the animint source code
-  kill.other.R.processes <- function(){
-    ps.cmd <- sprintf("ps -C R -o pid", ps.parameter)
-    ps.lines <- system(ps.cmd, intern=TRUE)
-    stopifnot(length(ps.lines) > 1)
-    ps.table <- read.table(text=ps.lines, header=TRUE, colClasses="integer")
-    pid <- ps.table$PID
-    kill.pid <- pid[pid != Sys.getpid()]
-    kill.cmd <- paste("kill", kill.pid)
-    system(kill.cmd)
-  }
-  kill.java.processes <- function(){
-    system("pkill java")
-  }
-kill.other.R.processes()
-kill.java.processes()
 setwd(system.file("tests", package = "animint"))
 source("testthat.R")
 ```
