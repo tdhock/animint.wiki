@@ -12,7 +12,12 @@ Tests are located [here](https://github.com/tdhock/animint/tree/master/tests) an
 devtools::check('path/to/animint')
 ```
 
-Since `R CMD check` can take a while, you could also run tests by doing
+Since `R CMD check` can take a while, you could also run just the testthat tests by doing
+
+```s
+devtools::install('path/to/animint') # First install any changes you've made
+source(system.file("tests", "testthat", package = "animint"))
+```
 
 ```s
 devtools::install('path/to/animint') # First install any changes you've made
