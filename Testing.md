@@ -17,6 +17,7 @@ Since `R CMD check` can take a while, you could also run just the testthat tests
 ```s
 devtools::install('path/to/animint') # First install any changes you've made
 setwd(system.file("tests", package = "animint"))
+system("pkill R")
 source("testthat.R")
 ```
 
