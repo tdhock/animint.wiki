@@ -17,7 +17,7 @@ Since `R CMD check` can take a while, you could also run tests by doing
 ```s
 devtools::install('path/to/animint') # First install any changes you've made
 setwd(system.file("tests", package = "animint"))
-for (i in list.files()){
+for (i in Sys.glob("*.R")){
   print(paste("Running:", i))
   source(system.file("tests", i, package = "animint"))
 }
