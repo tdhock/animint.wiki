@@ -1,6 +1,6 @@
 The R code in animint.R defines the animint compiler. This page attempts to describe the design of the compiler, to make it easier to improve.
 
-The main function is gg2animint which is called on a list of ggplots and options.
+The main function is animint2dir (gg2animint is deprecated since 2 June 2014) which is called on a list of ggplots and options.
 - it creates an environment called meta in which all plot meta-data will be stored.
 - it calls parsePlot(meta) on each ggplot. Since meta is an environment, it can be modified inside parsePlot.
   - parsePlot calls ggplot2::ggplot_build(meta$plot), which returns a list of panels and a list of data.frames for each layer, with evaluated aes. For example, if you wrote aes(year, color=region) then you will get a data.frame with columns x and color (not year and region).
