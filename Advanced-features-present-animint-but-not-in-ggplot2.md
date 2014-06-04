@@ -1,3 +1,7 @@
+## Use aes(href=url) for links
+Clicking a geom with aes(href=url) will open a new browser tab at that url. For example try clicking on the text "7.4 kb on chr11" on the bottom of this animint http://bl.ocks.org/tdhock/raw/cd64a8594722710b1182/
+Note that it doesn't make sense to use href and clickSelects aesthetics on the same geom, so the compiler will stop with an error in that case.
+
 ## Use aes(key=variable) for constancy in smooth transition durations
 By default animint will not use smooth transitions, but you can turn this on for e.g. a duration of 2 seconds for all the geoms with showSelected=year, by writing an option duration=list(year=2000). When there are not the same number of geoms drawn in each frame, you should specify aes(key=variable) to ensure constancy in transitions:
 http://bost.ocks.org/mike/constancy/ 
