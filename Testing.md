@@ -16,8 +16,8 @@ Since `R CMD check` can take a while, you could also run just the testthat tests
 
 ```s
 devtools::install('~/R/animint') # path to the animint source code
-setwd(system.file("tests/testthat", package = "animint"))
-source("../testthat.R")
+setwd(system.file("tests", package = "animint"))
+source("testthat.R")
 ```
 
 One should be able to run all tests via the code below, but in practice the tests/animation.R code will hang if servr is install, and the tests/testthat.R code will produce an error if servr is not installed.
