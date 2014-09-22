@@ -1,5 +1,3 @@
-## Running tests
-
 Before submitting a pull request, you should check whether your changes pass [our tests](https://github.com/tdhock/animint/tree/master/tests). You can easily run tests two different ways:
 
 ### Test with phantomjs
@@ -22,7 +20,7 @@ source("testthat.R")
 
 This approach can be helpful when troubleshooting test errors.
 
-## How does testing work?
+### How does testing actually work?
 
 Tests are designed to return informative messages in the case of failure (using the [testthat](http://adv-r.had.co.nz/Testing.html) testing framework). To understand these messages, one should have a high level understanding of what these tests are doing. Roughly speaking, tests are designed to verify that both the [compiler](https://github.com/tdhock/animint/wiki/Compiler-details) and [renderer](https://github.com/tdhock/animint/wiki/Renderer-details) work as intended. 
 
