@@ -1,12 +1,26 @@
-## Running tests locally
+## Running tests
 
-Before submitting a pull request, you should check whether your changes pass [our tests](https://github.com/tdhock/animint/tree/master/tests). You can run these tests by doing:
+Before submitting a pull request, you should check whether your changes pass [our tests](https://github.com/tdhock/animint/tree/master/tests). You can easily run tests two different ways:
+
+### Test with phantomjs
+
+To use phantomjs as a "browser" when testing, run the following from the command line (NOTE: TravisCI will replicate this test when you submit a pull request):
+
+```
+R -e 'devtools::install('path/to/animint'); setwd(system.file("tests", package = "animint")); source("testthat.R")'
+```
+
+### Test with Firefox
+
+To use Firefox as a browser when testing, run the following in an interactive session:
 
 ```s
 devtools::install('path/to/animint') # First install any changes you've made
 setwd(system.file("tests", package = "animint"))
 source("testthat.R")
 ```
+
+This approach can be helpful when troubleshooting test errors.
 
 ## How does testing work?
 
