@@ -5,10 +5,7 @@ Before submitting a pull request, you should check whether your changes pass [ou
 ```s
 devtools::install('path/to/animint') # First install any changes you've made
 setwd(system.file("tests", package = "animint"))
-for (i in Sys.glob("*.R")){
-  print(paste("Running:", i))
-  source(system.file("tests", i, package = "animint"))
-}
+source("testthat.R")
 ```
 
 ## How does testing work?
