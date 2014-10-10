@@ -2,7 +2,7 @@ Please add links to animints on this page.
 
 ## multiple selection
 
-[WorldBank select multiple countries](http://bl.ocks.org/tdhock/raw/011e7812feb1ba45200e/)
+[WorldBank select multiple countries](http://bl.ocks.org/tdhock/raw/ec6e614fe6485b8afe43/)
 
 [breakpoints select multiple segmentation models](http://bl.ocks.org/tdhock/raw/3eac15baba6460aa9b91/)
 
