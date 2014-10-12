@@ -1,4 +1,4 @@
-Before submitting a pull request, you should check whether your changes pass [our tests](https://github.com/tdhock/animint/tree/master/tests). You can easily run tests two different ways:
+Before submitting a pull request, you should check whether your changes pass [our tests](https://github.com/tdhock/animint/tree/master/tests). Tests can be run "non-interactively" with phantomjs "interactively" with Firefox. We've noticed that sometimes tests fail to run because a failure in the remote driver connection. In most cases, re-running the tests will solve that problem.
 
 ### Test with phantomjs
 
