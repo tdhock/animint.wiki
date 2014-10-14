@@ -1,24 +1,23 @@
 Before submitting a pull request, you should check whether your changes pass [our tests](https://github.com/tdhock/animint/tree/master/tests). Tests can be run "non-interactively" with phantomjs "interactively" with Firefox. We've noticed that sometimes tests fail to run because a failure in the remote driver connection. In most cases, re-running the tests will solve that problem.
 
+### Test with Firefox
+
+To use Firefox as a browser when testing, enter the following in your R console:
+
+```s
+testthat::test_dir("/path/to/animint/tests")
+```
+
+This approach can be helpful when troubleshooting test errors, but is much slower than phantomjs.
+
+
 ### Test with phantomjs
 
 To use phantomjs as a "browser" when testing, run the following from the command line (NOTE: TravisCI will replicate this test when you submit a pull request):
 
 ```
-R -e 'devtools::install('path/to/animint'); setwd(system.file("tests", package = "animint")); source("testthat.R")'
+R -e 'testthat::test_dir("/path/to/animint/tests")'
 ```
-
-### Test with Firefox
-
-To use Firefox as a browser when testing, run the following in an interactive session:
-
-```s
-devtools::install('path/to/animint') # First install any changes you've made
-setwd(system.file("tests", package = "animint"))
-source("testthat.R")
-```
-
-This approach can be helpful when troubleshooting test errors.
 
 ### How does testing actually work?
 
