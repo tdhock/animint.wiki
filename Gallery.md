@@ -10,7 +10,7 @@ Please add links to animints on this page.
 
 [Tornado select multiple states](http://bl.ocks.org/tdhock/raw/8495cd5164a38c360ee1/)
 
-[Montreal bikes select multiple counter locations](http://bl.ocks.org/tdhock/raw/fdc2de74b17204891232/)
+[Montreal bikes select multiple counter locations](http://bl.ocks.org/tdhock/raw/e31932cbc2d3f5635088/)
 
 ## complex big data examples from https://github.com/tdhock/animint-examples/
 
