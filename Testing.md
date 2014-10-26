@@ -5,7 +5,8 @@ Before submitting a pull request, you should check whether your changes pass [ou
 To use Firefox as a browser when testing, enter the following in your R console:
 
 ```s
-testthat::test_dir("/path/to/animint/tests")
+# assuming your working directory contains animint source code
+devtools::load_all(); testthat::test_dir("tests")
 ```
 
 This approach can be helpful when troubleshooting test errors, but is much slower than phantomjs.
@@ -13,11 +14,13 @@ This approach can be helpful when troubleshooting test errors, but is much slowe
 
 ### Test with phantomjs
 
-To use phantomjs as a "browser" when testing, run the following from the command line (NOTE: TravisCI will replicate this test when you submit a pull request):
+To use phantomjs as a "browser" when testing, you'll have to use the command line, navigate to the directory containing animint source and run the following
 
 ```
-R -e 'testthat::test_dir("/path/to/animint/tests")'
+R -e 'devtools::load_all(); testthat::test_dir("tests")'
 ```
+
+TravisCI also uses phantomjs to perform the tests when you push commits to GitHub
 
 ### How does testing actually work?
 
