@@ -16,4 +16,4 @@ Please add links to animints on this page.
 
 [L1-regularized logistic regression model of differences in ChIP-seq profiles](http://bl.ocks.org/tdhock/raw/de0b56f50d56ed6abf96/) from https://github.com/tdhock/animint-examples/ -- 4 selectors
 
-[Comparison of test error of 3 ChIP-seq peak detection algorithms](http://bl.ocks.org/tdhock/raw/8aabe15dd6a8727b0a40/) -- 3 selectors 
+[Comparison of test error of 3 ChIP-seq peak detection algorithms](http://bl.ocks.org/tdhock/raw/68597d86d31ce9e013d0/) -- 3 selectors 
