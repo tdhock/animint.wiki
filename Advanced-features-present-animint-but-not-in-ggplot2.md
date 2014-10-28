@@ -1,3 +1,11 @@
+## Use aes(tooltip=textVariable) for additional info
+
+It will be shown using an svg:title element which is usually rendered by a web browser as a little window of text that appears after you hover the mouse over an element.
+
+## Use aes(id=idvar) for CSS id attribute
+
+We will set the id of each SVG element to the value of idvar -- this is especially useful for headless browser testing when you want to select an element and then simulate a click on it.
+
 ## Use aes(href=url) for links
 Clicking a geom with aes(href=url) will open a new browser tab at that url. For example try clicking on the text "7.4 kb on chr11" on the bottom of this animint http://bl.ocks.org/tdhock/raw/cd64a8594722710b1182/
 Note that it doesn't make sense to use href and clickSelects aesthetics on the same geom, so the compiler will stop with an error in that case.
