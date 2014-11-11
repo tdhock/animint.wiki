@@ -1,5 +1,15 @@
 Please add links to animints on this page.
 
+## plots with explanations
+
+[Toby Dylan Hocking's examples page with R source code](http://sugiyama-www.cs.titech.ac.jp/~toby/animint/index.html)
+
+[Susan VanderPlas' animint tutorial pages](http://tdhock.github.io/animint/)
+
+[Carson Sievert's interactive animation of baseball data](http://cpsievert.github.io/baseballR/20140818/)
+
+[Carson Sievert's strike zone expansion viz](http://baseballwithr.wordpress.com/2014/11/11/interactive-visualization-of-strike-zone-expansion-5/)
+
 ## multiple selection
 
 [WorldBank select multiple countries](http://bl.ocks.org/tdhock/raw/ec6e614fe6485b8afe43/)
