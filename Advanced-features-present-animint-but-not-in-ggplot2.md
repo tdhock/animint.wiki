@@ -1,3 +1,7 @@
+## Use fill="transparent" for rectangles with a border but no interior
+
+For example http://bl.ocks.org/srvanderplas/raw/b7ee3272513f79c93d9a/
+
 ## Use aes(tooltip=textVariable) for additional info
 
 It will be shown using an svg:title element which is usually rendered by a web browser as a little window of text that appears after you hover the mouse over an element.
