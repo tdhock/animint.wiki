@@ -10,6 +10,10 @@ Please add links to animints on this page.
 
 [Carson Sievert's strike zone expansion viz](http://baseballwithr.wordpress.com/2014/11/11/interactive-visualization-of-strike-zone-expansion-5/)
 
+## single selection
+
+[Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
+
 ## multiple selection
 
 [WorldBank select multiple countries](http://bl.ocks.org/tdhock/raw/ec6e614fe6485b8afe43/)
