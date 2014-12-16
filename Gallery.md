@@ -12,7 +12,7 @@ Please add links to animints on this page.
 
 ## single selection
 
-[Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
+[Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) [with BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
 
 ## multiple selection
 
