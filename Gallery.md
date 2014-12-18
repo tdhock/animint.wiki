@@ -1,4 +1,4 @@
-Please add links to animints on this page.
+Please add links to animints (and their source code) on this page.
 
 ## plots with explanations
 
