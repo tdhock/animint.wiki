@@ -58,7 +58,7 @@ first=list(year=1975, country="United States")
 ```
 
 ## scale_size_animint to specify size in pixels
-consider https://github.com/tdhock/animint/blob/master/inst/examples/animint2dir.R
+consider https://github.com/tdhock/animint/blob/master/inst/examples/animint.R
 ```r
 ggplot()+
   geom_point(aes(fertility.rate, life.expectancy, clickSelects=country,
