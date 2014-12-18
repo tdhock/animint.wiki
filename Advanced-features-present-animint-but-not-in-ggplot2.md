@@ -22,7 +22,7 @@ http://bost.ocks.org/mike/constancy/
 https://github.com/tdhock/animint-examples/blob/master/examples/chip.seq.R
 
 ## Use chunk_vars=c("var1", "var2") to specify how much data to load at a time
-The gg2animint compiler will break up the data to plot in each geom into chunks of data. A chunk of data is a subset corresponding to unique value(s) of showSelected variable(s).
+The animint2dir compiler will break up the data to plot in each geom into chunks of data. A chunk of data is a subset corresponding to unique value(s) of showSelected variable(s).
 - This is useful for large data sets, so you only need to download the subset of data that is necessary for the current display.
 - animint will choose a default value of chunk_vars, so you should only need to specify it when your plot is displaying a large data set that is loading slowly.
 - For example, consider https://github.com/tdhock/animint-examples/blob/master/examples/chip.seq.R
@@ -58,7 +58,7 @@ first=list(year=1975, country="United States")
 ```
 
 ## scale_size_animint to specify size in pixels
-consider https://github.com/tdhock/animint/blob/master/inst/examples/gg2animint.R
+consider https://github.com/tdhock/animint/blob/master/inst/examples/animint2dir.R
 ```r
 ggplot()+
   geom_point(aes(fertility.rate, life.expectancy, clickSelects=country,
