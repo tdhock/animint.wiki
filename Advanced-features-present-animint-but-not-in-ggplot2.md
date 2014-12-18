@@ -17,7 +17,7 @@ Note that it doesn't make sense to use href and clickSelects aesthetics on the s
 ## Use aes(key=variable) for constancy in smooth transition durations
 By default animint will not use smooth transitions, but you can turn this on for e.g. a duration of 2 seconds for all the geoms with showSelected=year, by writing an option duration=list(year=2000). When there are not the same number of geoms drawn in each frame, you should specify aes(key=variable) to ensure constancy in transitions:
 http://bost.ocks.org/mike/constancy/ 
-- A simple data set where this is necessary is the World Bank data https://github.com/tdhock/animint/blob/master/examples/WorldBank.R
+- A simple data set where this is necessary is the World Bank data https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank.R
 - A more complicated real data set where this is necessary:
 https://github.com/tdhock/animint-examples/blob/master/examples/chip.seq.R
 
@@ -41,7 +41,7 @@ The chip.seq$probability data set has 1250000 rows:
 - if chunk_vars=character() then the data is not split, and there is just 1 chunk. Downloading all these data is very slow: you have to wait about 60 seconds before the plot is drawn.
 
 ## ggplot-specific options e.g. theme_animint(width=500)
-In animint, an interactive animation is defined as a list of ggplots. For ggplot-specific options, you can use theme_animint(). For example, consider https://github.com/tdhock/animint/blob/master/examples/WorldBank.R
+In animint, an interactive animation is defined as a list of ggplots. For ggplot-specific options, you can use theme_animint(). For example, consider https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank.R
 ```r
 ggplot()+
   theme_animint(height=2400)+
@@ -52,13 +52,13 @@ ggplot()+
 ```
 
 ## Specify the first selection with option first=list(variable=value)
-You can specify the subset of data to select when the interactive animation is first rendered. For example, consider https://github.com/tdhock/animint/blob/master/examples/WorldBank.R
+You can specify the subset of data to select when the interactive animation is first rendered. For example, consider https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank.R
 ```r
 first=list(year=1975, country="United States")
 ```
 
 ## scale_size_animint to specify size in pixels
-consider https://github.com/tdhock/animint/blob/master/examples/gg2animint.R
+consider https://github.com/tdhock/animint/blob/master/inst/examples/gg2animint.R
 ```r
 ggplot()+
   geom_point(aes(fertility.rate, life.expectancy, clickSelects=country,
