@@ -1,3 +1,7 @@
+## Multiple selection
+
+By default all selectors are single selection, but you can enable multiple selection using the option `selector.types=list(country="multiple")` for the country selection variable.
+
 ## Use fill="transparent" for rectangles with a border but no interior
 
 For example http://bl.ocks.org/srvanderplas/raw/b7ee3272513f79c93d9a/
