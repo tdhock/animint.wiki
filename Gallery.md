@@ -14,8 +14,6 @@ Please add links to animints (and their source code) on this page.
 
 [Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) with [BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
 
-[Hello Animint - IT crimes India](http://shubhank-srivastava.github.io/animintExample/)
-
 ## multiple selection
 
 [WorldBank select multiple countries](http://bl.ocks.org/tdhock/raw/ec6e614fe6485b8afe43/)
