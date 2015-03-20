@@ -4,5 +4,5 @@ The table below is a list of these which have been ported to Animint.
 
 | Animint          | by           | source                                                             | original Animation                                                |
 |------------------+--------------+--------------------------------------------------------------------+-------------------------------------------------------------------|
-| [[http://kferris10.github.io/AnimintTest-medium/][Brownian motion]]  | [[https://github.com/kferris10][Kevin Ferris]] | [[https://github.com/kferris10/AnimintTest/blob/master/test-medium.R]] | http://vis.supstat.com/2012/11/brownian-motion-with-r/            |
-| [[http://bl.ocks.org/caijun/raw/de9e0af9f5ce2ca3fb43/][Gradient descent]] | [[https://github.com/caijun][Jun Cai]]      | https://github.com/caijun/AnimintTest/blob/master/animint.test2.R  | http://vis.supstat.com/2013/03/gradient-descent-algorithm-with-r/ |
+| [[http://kferris10.github.io/AnimintTest-medium/][Brownian motion]]  | [[https://github.com/kferris10][Kevin Ferris]] | [[https://github.com/kferris10/AnimintTest/blob/master/test-medium.R][source]] | [[http://vis.supstat.com/2012/11/brownian-motion-with-r/][animation]]            |
+| [[http://bl.ocks.org/caijun/raw/de9e0af9f5ce2ca3fb43/][Gradient descent]] | [[https://github.com/caijun][Jun Cai]]      | [[https://github.com/caijun/AnimintTest/blob/master/animint.test2.R][source]]  | [[http://vis.supstat.com/2013/03/gradient-descent-algorithm-with-r/][animation]] |
