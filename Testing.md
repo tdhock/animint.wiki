@@ -26,7 +26,7 @@ We have a [collection of functions](https://github.com/tdhock/animint/blob/maste
 
 To access the DOM, simulate user behavior, and control the web browser that renders test plots, we reference a global object named `remDr`. This object is introduced to the global environment by `tests_init()` and is an instance of **RSelenium**'s [remoteDriver class](http://www.rdocumentation.org/packages/RSelenium/functions/remoteDriver-class). A good example of using `remDr` is the [`clickID()` function](https://github.com/tdhock/animint/blob/d27438df80c1a245744adea70dd1efe0a4216880/tests/testthat/functions.R#L21-L26). In this function, we use the `findElement` and `clickElement` methods to simulate a user click on an element with a certain ID.
 
-#### Debugging workflow
+#### Debugging workflow 1
 
 When writing a new test, say 'test-new.R', I suggest this workflow:
 
@@ -43,3 +43,16 @@ tests_run(filter = "new")
 ```
 
 This will give you access to the testing environment. If you are using phantomjs, it may be useful to see what's happening with: `remDr$screenshot(display = TRUE)`
+
+#### Debugging workflow 2
+
+Start R in the animint/tests directory, then do
+```r
+library(testthat)
+library(animint)
+library(RSelenium)
+tests_init("firefox")
+setwd("testthat")
+source("functions.R")
+```
+then execute whatever code you want in the test-*.R files.
