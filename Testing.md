@@ -1,6 +1,6 @@
 ### Quick start
 
-**animint** provides three functions for testing:
+**animint** provides three main functions for testing:
 
 ```r
 tests_init()
