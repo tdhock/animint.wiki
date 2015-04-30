@@ -24,7 +24,12 @@ Please add links to animints (and their source code) on this page.
 
 [Tornado select multiple states](http://bl.ocks.org/tdhock/raw/8495cd5164a38c360ee1/)
 
-[Montreal bikes select multiple counter locations](http://bl.ocks.org/tdhock/raw/ccd2c65933631f454c09/)
+Montreal bike data:
+
+| software | designer | published | notes |
+|----------|----------|-----------|-------|
+| Animint  | [Toby Dylan Hocking](https://github.com/tdhock) | [Oct 2014](http://bl.ocks.org/tdhock/raw/ccd2c65933631f454c09/)  |select multiple counter locations |
+| Tableau  | [Roberto Rocha](https://github.com/robroc) | [Nov 2011](http://www.montrealgazette.com/news/bike-traffic/index.html) |  select single location |
 
 ## complex big data examples 
 
