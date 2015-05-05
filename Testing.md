@@ -56,3 +56,88 @@ setwd("testthat")
 source("functions.R")
 ```
 then execute whatever code you want in the test-*.R files.
+
+
+### Inspect test builds locally with wercker
+
+#### Getting started
+
+[wercker](http://wercker.com/) allows us to essentially pull down the testing environment and inspect it locally. Here I'll walk through how to pull down and inspect [this build](https://app.wercker.com/#buildstep/5547df39909f121c3a040996). First, you'll need to [install](http://devcenter.wercker.com/docs/cli/installing.html) the wercker command line tool and login to wercker.
+
+```
+wercker login
+```
+
+Next, pull download the build image.
+
+```
+wercker pull 5547df2c909f121c3a040943
+```
+
+Load the image into docker (this could take a while).
+
+```
+docker load -i repository.tar 
+```
+
+Check that your image is there.
+
+```
+docker images
+```
+
+```
+REPOSITORY                       TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
+build-5547df2c909f121c3a040943   r-travis            3ab52601609b        37 minutes ago      1.852 GB
+```
+
+For some reason, I haven't had any luck using the `REPOSITORY` name to run the image, but using the `IMAGE ID` seems to work:
+
+```
+docker run -it --rm 3ab52601609b /bin/bash
+```
+
+#### Debugging inside the container
+
+Now we're inside the testing environment (in other words, we're now inside the docker container). Note you can `exit` this container at any time. 
+
+To ensure that tests run, you'll probably want to rename the package "source" to "animint" (otherwise animint tests might not work) and open R under animint's root path.
+
+```
+mv pipeline/source pipeline/animint
+cd pipeline/animint
+R
+```
+
+Next install animint's package dependencies, load animint, and run the tests. This should replicate the result you see on wercker (if not, I've made a mistake somewhere, so please let me know). 
+
+```r
+devtools::install_deps(dependencies = TRUE)
+devtools::install()
+setwd("tests"); source("testthat.R")
+```
+
+For debugging purposes, it's probably more convenient to use animint's test helper functions directly (instead of doing `setwd("tests"); source("testthat.R")`):
+
+```r
+tests_init()
+# use the filter argument to just run the broken tests
+tests_run(filter = "shiny")
+```
+
+
+### Cleaning up
+
+After you've identified the issue, you'll want to `exit` the container, and stop it from running. After `exit`ing, you can see any running containers with:
+
+```
+$ docker ps -a
+  CONTAINER ID        IMAGE                 COMMAND             CREATED             STATUS              PORTS                NAMES
+  9c7b6a7fc235        3ab52601609b:latest   "/bin/bash"         3 hours ago         Up 3 hours          1410/tcp, 8787/tcp   cocky_bell  
+```
+
+Note you can return just the `CONTAINER ID`(s) with `docker ps -aq`. To stop all running containers do:
+
+```
+$ docker stop $(docker ps -aq)
+```
