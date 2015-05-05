@@ -113,6 +113,7 @@ Next install animint's package dependencies, load animint, and run the tests. Th
 
 ```r
 devtools::install_deps(dependencies = TRUE)
+devtools::install_github("tdhock/ggplot2")
 devtools::install()
 setwd("tests"); source("testthat.R")
 ```
