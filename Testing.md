@@ -131,7 +131,10 @@ tests_run(filter = "shiny")
 After you've identified the issue, you'll want to `exit` the container, and stop it from running. After `exit`ing, you can see any running containers with:
 
 ```
-$ docker ps -a
+docker ps -a
+```
+
+```
   CONTAINER ID        IMAGE                 COMMAND             CREATED             STATUS              PORTS                NAMES
   9c7b6a7fc235        3ab52601609b:latest   "/bin/bash"         3 hours ago         Up 3 hours          1410/tcp, 8787/tcp   cocky_bell  
 ```
@@ -139,11 +142,11 @@ $ docker ps -a
 Note you can return just the `CONTAINER ID`(s) with `docker ps -aq`. To stop all running containers do:
 
 ```
-$ docker stop $(docker ps -aq)
+docker stop $(docker ps -aq)
 ```
 
 Finally, if you want, you can remove the image with
 
 ```
-$ docker rmi 3ab52601609b 
+docker rmi 3ab52601609b 
 ```
