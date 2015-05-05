@@ -141,3 +141,9 @@ Note you can return just the `CONTAINER ID`(s) with `docker ps -aq`. To stop all
 ```
 $ docker stop $(docker ps -aq)
 ```
+
+Finally, if you want, you can remove the image with
+
+```
+$ docker rmi 3ab52601609b 
+```
