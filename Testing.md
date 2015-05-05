@@ -120,6 +120,9 @@ setwd("tests"); source("testthat.R")
 For debugging purposes, it's probably more convenient to use animint's test helper functions directly (instead of doing `setwd("tests"); source("testthat.R")`):
 
 ```r
+library("animint")
+library("RSelenium")
+library("testthat")
 tests_init()
 # use the filter argument to just run the broken tests
 tests_run(filter = "shiny")
