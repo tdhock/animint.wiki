@@ -8,7 +8,7 @@ tests_run()
 tests_exit()
 ```
 
-`test_init()` will start up a ["remote-controlled" web browser](http://docs.seleniumhq.org/projects/remote-control/) and a local [file server](http://en.wikipedia.org/wiki/File_server). By default, `test_init()` will initialize [phantomjs](http://phantomjs.org/), but you should make sure tests pass on Firefox with `tests_init("firefox"); tests_run()` 
+`test_init()` will start up a ["remote-controlled" web browser](http://docs.seleniumhq.org/projects/remote-control/) and a local [file server](http://en.wikipedia.org/wiki/File_server). By default, `test_init()` will initialize [phantomjs](http://phantomjs.org/), but you should make sure tests pass on Firefox with `tests_init("firefox"); tests_run()` before pushing changes to GitHub.
 
 Tests adhere to the [testthat](http://adv-r.had.co.nz/Testing.html) framework and are automagically performed via [TravisCI](https://travis-ci.org/tdhock/animint) everytime we push to GitHub. If you want to simulate what TravisCI does, simply run `tests_init(); tests_run()`.
 
