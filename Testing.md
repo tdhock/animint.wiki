@@ -10,7 +10,7 @@ tests_exit()
 
 `test_init()` will start up a ["remote-controlled" web browser](http://docs.seleniumhq.org/projects/remote-control/) and a local [file server](http://en.wikipedia.org/wiki/File_server). By default, `test_init()` will initialize [phantomjs](http://phantomjs.org/), but you should make sure tests pass on Firefox with `tests_init("firefox"); tests_run()` before pushing changes to GitHub.
 
-Tests adhere to the [testthat](http://adv-r.had.co.nz/Testing.html) framework and are automagically performed via [TravisCI](https://travis-ci.org/tdhock/animint) everytime we push to GitHub. If you want to simulate what TravisCI does, simply run `tests_init(); tests_run()`.
+Tests adhere to the [testthat](http://adv-r.had.co.nz/Testing.html) framework and are automagically performed via [TravisCI](https://travis-ci.org/tdhock/animint) and [wercker](https://app.wercker.com/#applications/5543db5c771355eb4000a90b) everytime we push to GitHub. If you want to simulate those tests locally, simply run `tests_init(); tests_run()`. If, for some reason, your machine doesn't mimic wercker results, we can actually [pull down wercker building environment and inspect it](https://github.com/tdhock/animint/wiki/Testing#inspect-test-builds-locally-with-wercker).
 
 ### Testing philosophy
 
