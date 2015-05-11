@@ -8,30 +8,30 @@ tests_run()
 tests_exit()
 ```
 
-In general, `test_init()` will start up a "remote-controlled" web browser and a local file server. Both of these things are needed throughout the tests, so it's sensible to start them once, then `tests_exit()` once tests are finished. By default, `test_init()` will use [phantomjs](http://phantomjs.org/) as the web browser, but it may be desirable to use a non-headless browser (e.g., `tests_init("firefox")`) for interactive testing so you can watch what's happening.
+`test_init()` will start up a ["remote-controlled" web browser](http://docs.seleniumhq.org/projects/remote-control/) and a local [file server](http://en.wikipedia.org/wiki/File_server). By default, `test_init()` will initialize [phantomjs](http://phantomjs.org/) as the web browser, but you should make sure tests pass on Firefox with `tests_init("firefox"); tests_run()` 
 
-Tests adhere to the [testthat](http://adv-r.had.co.nz/Testing.html) framework and are automagically performed via [TravisCI](https://travis-ci.org/tdhock/animint) everytime we push to GitHub. If you want to simulate what TravisCI does, simply run `devtools::check("path/to/animint")`.
+Tests adhere to the [testthat](http://adv-r.had.co.nz/Testing.html) framework and are automagically performed via [TravisCI](https://travis-ci.org/tdhock/animint) everytime we push to GitHub. If you want to simulate what TravisCI does, simply run `tests_init(); tests_run()`.
 
-### What are we actually testing?
+### Testing philosophy
 
-Tests are designed to verify that both the [compiler](https://github.com/tdhock/animint/wiki/Compiler-details) and [renderer](https://github.com/tdhock/animint/wiki/Renderer-details) work as intended. Testing is relatively easy on the compiler side as we simply check whether the list returned by `animint2dir()` contains what we expect. To test the renderer, we have to check whether the [DOM](http://en.wikipedia.org/wiki/Document_Object_Model) contains what we expect. To automate this process within R, we make use of a few tools. First, the [servr package](https://github.com/yihui/servr) creates a local file server running in a separate R session which serves various files created during the test (this extra session is killed upon exiting the test). Second, [RSelenium](https://github.com/johndharrison/RSelenium/) provides a way to render visualizations in different browsers, simulate user interactions, and obtain the resulting page source.
+Tests are designed to verify that both the [compiler](https://github.com/tdhock/animint/wiki/Compiler-details) and [renderer](https://github.com/tdhock/animint/wiki/Renderer-details) work as intended. Testing is relatively easy on the compiler side as we simply check whether the list returned by `animint2dir()` contains what we expect. To test the renderer, we have to check whether the [DOM](http://en.wikipedia.org/wiki/Document_Object_Model) contains what we expect.
 
 ### Writing tests
+
+#### Accessing the DOM
+
+To access the DOM, simulate user behavior, and control the web browser that renders test plots, we reference a global object named `remDr`. This object is introduced to the global environment by `tests_init()` and is an instance of **RSelenium**'s [remoteDriver class](http://www.rdocumentation.org/packages/RSelenium/functions/remoteDriver-class). A good example of using `remDr` is the [`getHTML()` function](https://github.com/tdhock/animint/blob/888a0b4521673ed3234fcaa807140a0cfe6c8339/tests/testthat/functions.R#L28-L30). In this function, we query the current page source and return it as an R object. 
 
 #### Reusable functions
 
 We have a [collection of functions](https://github.com/tdhock/animint/blob/master/tests/testthat/functions.R) that are reused across the testing suite. For example, `animint2HTML()` is a wrapper around `animint2dir()` that adds the _rendered_ SVG/HTML to the function output. If you write tests, please try to understand and use these functions so we don't re-invent the wheel. 
-
-#### Accessing the DOM
-
-To access the DOM, simulate user behavior, and control the web browser that renders test plots, we reference a global object named `remDr`. This object is introduced to the global environment by `tests_init()` and is an instance of **RSelenium**'s [remoteDriver class](http://www.rdocumentation.org/packages/RSelenium/functions/remoteDriver-class). A good example of using `remDr` is the [`clickID()` function](https://github.com/tdhock/animint/blob/d27438df80c1a245744adea70dd1efe0a4216880/tests/testthat/functions.R#L21-L26). In this function, we use the `findElement` and `clickElement` methods to simulate a user click on an element with a certain ID.
 
 #### Debugging workflow 1
 
 When writing a new test, say 'test-new.R', I suggest this workflow:
 
 ```r
-tests_init()
+tests_init("firefox")
 tests_run(filter = "new")
 ```
 
