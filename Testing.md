@@ -12,6 +12,8 @@ tests_exit()
 
 Tests adhere to the [testthat](http://adv-r.had.co.nz/Testing.html) framework and are automagically performed via [TravisCI](https://travis-ci.org/tdhock/animint) and [wercker](https://app.wercker.com/#applications/5543db5c771355eb4000a90b) everytime we push to GitHub. If you want to simulate those tests locally, simply run `tests_init(); tests_run()`. If, for some reason, your machine doesn't mimic wercker results, we can actually [pull down wercker building environment and inspect it](https://github.com/tdhock/animint/wiki/Testing#inspect-test-builds-locally-with-wercker).
 
+These tests are currently encountering problems on Windows machines.  This issue will be fixed shortly.
+
 ### Testing philosophy
 
 Tests are designed to verify that both the [compiler](https://github.com/tdhock/animint/wiki/Compiler-details) and [renderer](https://github.com/tdhock/animint/wiki/Renderer-details) work as intended. Testing is relatively easy on the compiler side as we simply check whether the list returned by `animint2dir()` contains what we expect. To test the renderer, we have to check whether the [DOM](http://en.wikipedia.org/wiki/Document_Object_Model) contains what we expect.
