@@ -14,6 +14,8 @@ Please add links to animints (and their source code) on this page.
 
 [Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) with [BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
 
+[Data viz with 206 selectors](http://bl.ocks.org/tdhock/raw/36dc08ace6bd39f8693e/) of [PeakSegJoint](https://github.com/tdhock/PeakSegJoint) model on [chunk1 of the PeakSegDP exampleData set](https://github.com/tdhock/PeakSegDP/tree/master/inst/exampleData) [TODO:add data and source code to animint-examples](https://github.com/tdhock/animint-examples/tree/master/examples).
+
 ## multiple selection
 
 [WorldBank select multiple countries](http://bl.ocks.org/tdhock/raw/ec6e614fe6485b8afe43/)
