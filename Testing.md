@@ -55,7 +55,7 @@ library(animint)
 library(RSelenium)
 tests_init("firefox")
 setwd("testthat")
-source("functions.R")
+source("helper-functions.R")
 ```
 then execute whatever code you want in the test-*.R files.
 
