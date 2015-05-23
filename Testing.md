@@ -26,7 +26,7 @@ To access the DOM, simulate user behavior, and control the web browser that rend
 
 #### Reusable functions
 
-We have a [collection of functions](https://github.com/tdhock/animint/blob/master/tests/testthat/functions.R) that are reused across the testing suite. For example, `animint2HTML()` is a wrapper around `animint2dir()` that adds the _rendered_ SVG/HTML to the function output. If you write tests, please try to understand and use these functions so we don't re-invent the wheel. 
+We have a [collection of functions](https://github.com/tdhock/animint/blob/master/tests/testthat/helper-functions.R) that are reused across the testing suite. For example, `animint2HTML()` is a wrapper around `animint2dir()` that adds the _rendered_ SVG/HTML to the function output. If you write tests, please try to understand and use these functions so we don't re-invent the wheel. 
 
 #### Debugging workflow 1
 
