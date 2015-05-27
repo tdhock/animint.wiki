@@ -16,6 +16,8 @@ Please add links to animints (and their source code) on this page.
 
 [Data viz with 206 selectors](http://bl.ocks.org/tdhock/raw/36dc08ace6bd39f8693e/) of [PeakSegJoint](https://github.com/tdhock/PeakSegJoint) model on [chunk1 of the PeakSegDP exampleData set](https://github.com/tdhock/PeakSegDP/tree/master/inst/exampleData) [[source](https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R)].
 
+[PeakSegJoint heuristic segmentation algorithm demonstration](http://bl.ocks.org/tdhock/raw/4547580798d4056b8529/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-heuristic-algo.R)].
+
 ## multiple selection
 
 [WorldBank select multiple countries](http://bl.ocks.org/tdhock/raw/ec6e614fe6485b8afe43/)
