@@ -44,6 +44,16 @@ The chip.seq$probability data set has 1250000 rows:
 - if chunk_vars="sample1" then the data is broken up into 7 chunks, 1 for each unique value of the sample1 variable.
 - if chunk_vars=character() then the data is not split, and there is just 1 chunk. Downloading all these data is very slow: you have to wait about 60 seconds before the plot is drawn.
 
+Summary:
+
+| chunk_vars                               | chunk files | chunk_order                              | nest_order                               | subset_order                    |
+|------------------------------------------|-------------|------------------------------------------|------------------------------------------|---------------------------------|
+| sample1, sample2, complexity.i, set.name | 1250        | sample1, sample2, complexity.i, set.name | (none)                                   | (none)                          |
+| sample1                                  | 7           | sample1                                  | sample2, complexity.i, set.name          | sample2, complexity.i, set.name |
+| (none)                                   | 1           | (none)                                   | sample1, sample2, complexity.i, set.name |                                 |
+
+
+
 ## ggplot-specific options e.g. theme_animint(width=500)
 In animint, an interactive animation is defined as a list of ggplots. For ggplot-specific options, you can use theme_animint(). For example, consider https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank.R
 ```r
