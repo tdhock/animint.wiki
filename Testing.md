@@ -12,7 +12,7 @@ tests_exit()
 
 Tests adhere to the [testthat](http://adv-r.had.co.nz/Testing.html) framework and are automagically performed via [TravisCI](https://travis-ci.org/tdhock/animint) and [wercker](https://app.wercker.com/#applications/5543db5c771355eb4000a90b) everytime we push to GitHub. If you want to simulate those tests locally, simply run `tests_init(); tests_run()`. If, for some reason, your machine doesn't mimic wercker results, we can actually [pull down wercker building environment and inspect it](https://github.com/tdhock/animint/wiki/Testing#inspect-test-builds-locally-with-wercker).
 
-These tests are currently encountering problems on Windows machines.  This issue will be fixed shortly.
+On Windows machines, these tests work better using Firefox with `tests_init("firefox")`.
 
 ### Testing philosophy
 
