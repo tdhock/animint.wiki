@@ -10,6 +10,8 @@ Please add links to animints (and their source code) on this page.
 
 [Carson Sievert's strike zone expansion viz](http://baseballwithr.wordpress.com/2014/11/11/interactive-visualization-of-strike-zone-expansion-5/)
 
+[Kevin Ferris's visualization of pirate attacks](http://kferris10.github.io/AnimintBlog/Visualizing-Pirate-Attacks-in-R/)
+
 ## single selection
 
 [Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) with [BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
