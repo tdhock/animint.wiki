@@ -16,6 +16,8 @@ Please add links to animints (and their source code) on this page.
 
 [Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) with [BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
 
+[Max margin interval regression for supervised segmentation model selection](http://bl.ocks.org/tdhock/raw/494df811068dedd65ea1/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
+
 [Data viz with 206 selectors](http://bl.ocks.org/tdhock/raw/cfc5d67636ee76d42be0/) of [PeakSegJoint](https://github.com/tdhock/PeakSegJoint) model on [chunk1 of the PeakSegDP exampleData set](https://github.com/tdhock/PeakSegDP/tree/master/inst/exampleData) [[source](https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R)].
 
 [PeakSegJoint heuristic segmentation algorithm demonstration](http://bl.ocks.org/tdhock/raw/ffe5fe7f693564aba165/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-heuristic-algo.R)].
