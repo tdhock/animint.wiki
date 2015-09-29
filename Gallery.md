@@ -22,6 +22,8 @@ Please add links to animints (and their source code) on this page.
 
 [PeakSegJoint heuristic segmentation algorithm demonstration](http://bl.ocks.org/tdhock/raw/ffe5fe7f693564aba165/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-heuristic-algo.R)].
 
+[Consistency of PeakSegJoint and PeakSeg in simulated Poisson data](http://bl.ocks.org/tdhock/raw/8e19dc85274185b77965/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-consistency.R)]
+
 ## multiple selection
 
 [WorldBank facets + select multiple countries](http://bl.ocks.org/tdhock/raw/217823c39eb1fc7c5dc9/)
