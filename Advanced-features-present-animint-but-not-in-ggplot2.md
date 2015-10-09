@@ -84,3 +84,37 @@ ggplot()+
   make_text(WorldBank, 5, 80, "year")+
   scale_size_animint(pixel.range=c(2,20), breaks=10^(4:9))
 ```
+
+## Data-based selector names using .variable .value aesthetics
+
+Usually selector names are defined in `aes`, but that becomes inconvenient if you have many selectors in your data viz. For example say you have 20 different selector variable names, `selector1value` ... `selector20value`. The usual way to define your data viz would be
+```r
+viz <- list(
+  points=ggplot()+
+    geom_point(aes(clickSelects=selector1value), data=data1)+
+    ...
+    geom_point(aes(clickSelects=selector20value),data=data20)
+)
+```
+However that method is bad since it violates the DRY principle (Don't Repeat Yourself). Another way to do that would be to use a for loop:
+
+```r
+viz <- list(points=ggplot())
+for(selector.name in selector.name.vec){
+  data.for.selector <- all.data.list[[selector.name]]
+  viz$points <- viz$points +
+    geom_point(aes_string(clickSelects=selector.name),
+               data=data.for.selector)
+}
+```
+That method is bad since it is slow. The preferable method is to use `clickSelects.variable` and `clickSelects.value` aesthetics:
+
+```r
+viz <- list(
+  points=ggplot()+
+    geom_point(aes(clickSelects.variable=selector.name,
+                   clickSelects.value=selector.value),
+               data=all.data)
+)
+```
+The animint compiler will look through the data.frame `all.data` and create selectors for each of the distinct values of `all.data$selector.name`. Clicking one of the data points will update the corresponding selector with the value indicated in `all.data$selector.value`. You can similarly use one geom with `showSelected.variable` and `showSelected.value` instead of a bunch of different geoms with `showSelected`.
