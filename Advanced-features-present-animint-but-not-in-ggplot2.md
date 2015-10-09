@@ -107,7 +107,7 @@ for(selector.name in selector.name.vec){
                data=data.for.selector)
 }
 ```
-That method is bad since it is slow. The preferable method is to use `clickSelects.variable` and `clickSelects.value` aesthetics:
+That method is bad since it is slow to construct `viz`, and the compiled viz potentially takes up a lot of disk space since there will be a small tsv file for each `geom_point`. The preferable method is to use `clickSelects.variable` and `clickSelects.value` aesthetics:
 
 ```r
 viz <- list(
@@ -117,4 +117,4 @@ viz <- list(
                data=all.data)
 )
 ```
-The animint compiler will look through the data.frame `all.data` and create selectors for each of the distinct values of `all.data$selector.name`. Clicking one of the data points will update the corresponding selector with the value indicated in `all.data$selector.value`. You can similarly use one geom with `showSelected.variable` and `showSelected.value` instead of a bunch of different geoms with `showSelected`. For an example with timings that shows why this is beneficial, see https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R 
+The animint compiler will look through the data.frame `all.data` and create selectors for each of the distinct values of `all.data$selector.name`. Clicking one of the data points will update the corresponding selector with the value indicated in `all.data$selector.value`. You can similarly use one geom with `showSelected.variable` and `showSelected.value` instead of a bunch of different geoms with `showSelected`. For an example with timings and disk space measurements that shows why this is beneficial, see https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R 
