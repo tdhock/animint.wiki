@@ -20,6 +20,11 @@ Tests are designed to verify that both the [compiler](https://github.com/tdhock/
 
 ### Writing tests
 
+Since 10 Oct 2015 tests are organized into the following categories. Each category is run in a separate entry of the Travis [build matrix](http://docs.travis-ci.com/user/environment-variables/#Defining-Variables-in-.travis.yml).
+- test-compiler-*.R: do not need a headless browser, since they only test the JSON/CSV files.
+- test-renderer1-*.R, test-renderer2-*.R: do need a headless browser since they test the renderer HTML. For some reason phantomjs stops if these two categories are combined, so the current workaround is to test them separately.
+- test-shiny.R: does need a headless browser but for some reason does not work on travis/wercker. Make sure this passes on your local machine before merging any PRs.
+
 #### Accessing the DOM
 
 To access the DOM, simulate user behavior, and control the web browser that renders test plots, we reference a global object named `remDr`. This object is introduced to the global environment by `tests_init()` and is an instance of **RSelenium**'s [remoteDriver class](http://www.rdocumentation.org/packages/RSelenium/functions/remoteDriver-class). A good example of using `remDr` is the [`getHTML()` function](https://github.com/tdhock/animint/blob/888a0b4521673ed3234fcaa807140a0cfe6c8339/tests/testthat/functions.R#L28-L30). In this function, we query the current page source and return it as an R object. 
