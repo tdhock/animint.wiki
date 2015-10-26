@@ -10,6 +10,10 @@ For example http://bl.ocks.org/srvanderplas/raw/b7ee3272513f79c93d9a/
 
 It will be shown using an svg:title element which is usually rendered by a web browser as a little window of text that appears after you hover the mouse over an element.
 
+## Use selectize option to show/hide selector widgets
+
+For example in https://github.com/tdhock/animint/blob/PredictedPeaks/tests/testthat/test-renderer2-PredictedPeaks.R#L176 `selectize=list(dotID=TRUE, chrom=FALSE)` means to render a selectize widget for the dotID variable but not for chrom.
+
 ## Use aes(id=idvar) for CSS id attribute
 
 We will set the id of each SVG element to the value of idvar -- this is especially useful for headless browser testing when you want to select an element and then simulate a click on it.
