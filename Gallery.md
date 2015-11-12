@@ -26,7 +26,7 @@ Please add links to animints (and their source code) on this page.
 
 ## multiple selection
 
-[WorldBank facets + select multiple countries](http://bl.ocks.org/tdhock/raw/217823c39eb1fc7c5dc9/)
+[WorldBank facets + select multiple countries](http://bl.ocks.org/tdhock/raw/9414d390fd7647f9fc8a/)
 
 [WorldBank select multiple countries + bars](http://bl.ocks.org/tdhock/raw/ec6e614fe6485b8afe43/)
 
