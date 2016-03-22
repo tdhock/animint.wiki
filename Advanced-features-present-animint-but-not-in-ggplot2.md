@@ -22,7 +22,7 @@ For example in https://github.com/tdhock/animint/blob/PredictedPeaks/tests/testt
 
 ## Use aes(id=idvar) for CSS id attribute
 
-We will set the id of each SVG element to the value of idvar -- this is especially useful for headless browser testing when you want to select an element and then simulate a click on it.
+We will set the id of each SVG element to the value of idvar -- this is especially useful for headless browser testing when you want to select an element and then simulate a click on it. NB: [id should be unique in the entire document, should contain at least one character, and no spaces](https://html.spec.whatwg.org/multipage/dom.html#the-id-attribute).
 
 ## Use aes(href=url) for links
 Clicking a geom with aes(href=url) will open a new browser tab at that url. For example try clicking on the text "7.4 kb on chr11" on the bottom of this animint http://bl.ocks.org/tdhock/raw/cd64a8594722710b1182/
