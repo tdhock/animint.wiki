@@ -1,6 +1,12 @@
-## Multiple selection
+## Single or multiple selection (selector.types option)
 
-By default all selectors are single selection, but you can enable multiple selection using the option `selector.types=list(country="multiple")` for the country selection variable.
+The compiler infers a default for each selection variable. Here are some rules that are used:
+
+* The time/animation variable is always single selection.
+* The selector variables that appear in categorical legends are by default multiple selection.
+* Other variables are by default single selection.
+
+You can specify single or multiple selection for each variable via the `selector.types=list(country="multiple", year="single")` option.
 
 ## Use fill="transparent" for rectangles with a border but no interior
 
