@@ -52,6 +52,6 @@ Montreal bike data:
 
 [L1-regularized logistic regression model of differences in ChIP-seq profiles](http://bl.ocks.org/tdhock/raw/de0b56f50d56ed6abf96/) from https://github.com/tdhock/animint-examples/ -- 4 selectors
 
-[Comparison of test error of 3 ChIP-seq peak detection algorithms](http://bl.ocks.org/tdhock/raw/68597d86d31ce9e013d0/) -- 3 selectors, 5 plots. [Other version with colored ROC curves and 6 plots](http://cbio.ensmp.fr/~thocking/figure-dp-peaks-interactive/index.html).
+[BROKEN: Comparison of test error of 3 ChIP-seq peak detection algorithms](http://bl.ocks.org/tdhock/raw/68597d86d31ce9e013d0/) -- 3 selectors, 5 plots. [Other version with colored ROC curves and 6 plots](http://cbio.ensmp.fr/~thocking/figure-dp-peaks-interactive/index.html).
 
-[Differentially methylated regions, 4 selectors](http://bl.ocks.org/tdhock/raw/792c1633e2a5323d4192/)
+[BROKEN: Differentially methylated regions, 4 selectors](http://bl.ocks.org/tdhock/raw/792c1633e2a5323d4192/)
