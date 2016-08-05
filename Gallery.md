@@ -26,6 +26,8 @@ Please add links to animints (and their source code) on this page.
 
 [Demonstration of Pruned Dynamic Programming Algorithm](http://bl.ocks.org/tdhock/raw/cd85a86c714b5a893b82cd87aa686cfa/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-unconstrained-PDPA-normal.R)
 
+[Demo of constrained Pruned DPA](http://bl.ocks.org/tdhock/raw/8c5dd0af533e24a893e7c5232f9bc94c/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-PeakSegPDPA-demo.R)
+
 ## multiple selection
 
 [WorldBank facets + select multiple countries](http://bl.ocks.org/tdhock/raw/9414d390fd7647f9fc8a/), [source](https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank-facets.R).
