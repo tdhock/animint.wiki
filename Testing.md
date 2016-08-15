@@ -1,3 +1,7 @@
+### Installation
+
+Make sure you have the correct versions of the testing software! Working versions of firefox, selenium and RSelenium are listed in [testthat.R](https://github.com/tdhock/animint/blob/master/tests/testthat.R) and the working version of phantomjs is listed in [wercker.yml](https://github.com/tdhock/animint/blob/master/wercker.yml).
+
 ### Quick start
 
 **animint** provides three main functions for testing:
