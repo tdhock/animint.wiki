@@ -74,6 +74,12 @@ ggplot()+
            data=WorldBank, stat="identity", position="identity")+
   coord_flip()
 ```
+## Use theme_animint(update_axes=c("x", "y") to update axes of plots
+For eg. Adding the line:
+```
++ theme_animint(update_axes=c("y"))
+```
+to the `ts` plot of [this Tornado animint](https://github.com/tdhock/animint/blob/master/inst/examples/Tornadoes_works.R#L61) gives you [this viz](http://bl.ocks.org/faizan-khan-iit/raw/0c651d949d8d1951a8f1d1de5901abc1/) with y axis updates.
 
 ## Specify the first selection with option first=list(variable=value)
 You can specify the subset of data to select when the interactive animation is first rendered. For example, consider https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank.R
