@@ -48,6 +48,8 @@ Montreal bike data:
 
 ## complex big data examples 
 
+[Peaks in target interval if infeasible models are allowed](http://bl.ocks.org/tdhock/raw/cabc7fca37ab3b71219f7548749da286/) [source](https://github.com/tdhock/PeakSegFPOP/blob/master/figure-min-err-peaks.R).
+
 [Max-margin supervised penalty learning for peak detection in ChIP-seq data](http://bl.ocks.org/tdhock/raw/9311ca39d643d127e04a088814c81ee1/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-large-margin.R)
 
 [Peak detection test ROC curves](http://cbio.ensmp.fr/~thocking/chip-seq-chunk-db/figure-roc-test/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-roc-test.R?fileviewer=file-view-default).
