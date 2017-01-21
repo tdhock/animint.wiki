@@ -2,9 +2,7 @@ Please add links to animints (and their source code) on this page.
 
 ## plots with explanations
 
-[BROKEN: Toby Dylan Hocking's examples page with R source code](http://sugiyama-www.cs.titech.ac.jp/~toby/animint/index.html)
-
-[Susan VanderPlas' animint tutorial pages](http://tdhock.github.io/animint/)
+[Animint tutorial pages, originally by Susan VanderPlas, with additions from other animint devs](http://tdhock.github.io/animint/)
 
 [Carson Sievert's interactive animation of baseball data](http://cpsievert.github.io/baseballR/20140818/)
 
@@ -48,7 +46,7 @@ Montreal bike data:
 
 ## complex big data examples 
 
-[Peaks in target interval if infeasible models are allowed](http://bl.ocks.org/tdhock/raw/cabc7fca37ab3b71219f7548749da286/) [source](https://github.com/tdhock/PeakSegFPOP/blob/master/figure-min-err-peaks.R).
+[Peaks in target interval if infeasible models are allowed](http://members.cbio.mines-paristech.fr/~thocking/figure-min-err-peaks/) [source](https://github.com/tdhock/PeakSegFPOP/blob/master/figure-min-err-peaks.R).
 
 [Max-margin supervised penalty learning for peak detection in ChIP-seq data](http://bl.ocks.org/tdhock/raw/9311ca39d643d127e04a088814c81ee1/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-large-margin.R)
 
