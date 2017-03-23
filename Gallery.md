@@ -20,6 +20,8 @@ Please add links to animints (and their source code) on this page.
 
 [Data viz with 206 selectors](http://bl.ocks.org/tdhock/raw/cfc5d67636ee76d42be0/) of [PeakSegJoint](https://github.com/tdhock/PeakSegJoint) model on [chunk1 of the PeakSegDP exampleData set](https://github.com/tdhock/PeakSegDP/tree/master/inst/exampleData) [[source](https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R)].
 
+[Cost/slack minimization over all feature thresholds, for building max margin interval tree models](http://bl.ocks.org/tdhock/raw/105352ef496c22a80aea7c326b64c0a3/) [source](https://github.com/tdhock/mmit-paper/blob/master/figure-penaltyLearning.R)
+
 [PeakSegJoint heuristic segmentation algorithm demonstration](http://bl.ocks.org/tdhock/raw/aef616ba22fee33e82f5/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-heuristic-algo.R)].
 
 [Consistency of PeakSegJoint and PeakSeg in simulated Poisson data](http://bl.ocks.org/tdhock/raw/8e19dc85274185b77965/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-consistency.R)]
