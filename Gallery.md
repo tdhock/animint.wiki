@@ -32,6 +32,8 @@ Please add links to animints (and their source code) on this page.
 
 ## multiple selection
 
+[Compare interval regression tree model predictions](http://bl.ocks.org/tdhock/raw/4762f338b3e454d5fb7cecfeba9c27d4/), [source](https://github.com/tdhock/mmit-paper/blob/master/figure-evaluate-predictions.R)
+
 [WorldBank facets + select multiple countries](http://bl.ocks.org/tdhock/raw/9414d390fd7647f9fc8a/), [source](https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank-facets.R).
 
 [WorldBank data viz for Animint paper](http://bl.ocks.org/tdhock/raw/8ce47eebb3039263878f/), [source](https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank-paper.R).
