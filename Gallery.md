@@ -26,7 +26,7 @@ Please add links to animints (and their source code) on this page.
 
 [Consistency of PeakSegJoint and PeakSeg in simulated Poisson data](http://bl.ocks.org/tdhock/raw/8e19dc85274185b77965/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-consistency.R)]
 
-[Demonstration of Pruned Dynamic Programming Algorithm](http://bl.ocks.org/tdhock/raw/cd85a86c714b5a893b82cd87aa686cfa/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-unconstrained-PDPA-normal.R)
+Demonstrations of Pruned Dynamic Programming Algorithm: [4 data](http://bl.ocks.org/tdhock/raw/cd85a86c714b5a893b82cd87aa686cfa/), [234 data](http://members.cbio.mines-paristech.fr/~thocking/figure-unconstrained-PDPA-normal-big/), [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-unconstrained-PDPA-normal.R)
 
 [Demo of constrained Pruned DPA](http://bl.ocks.org/tdhock/raw/8c5dd0af533e24a893e7c5232f9bc94c/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-PeakSegPDPA-demo.R)
 
