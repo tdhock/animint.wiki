@@ -17,7 +17,7 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
-ML algos predicting species presence, with Lasso coefficients, 10-fold CV:
+ML algos predicting species presence, with Lasso coefficients, 10-fold CV, [source](https://github.com/tdhock/species-variable-selection/blob/master/figure-batchtools-expired.R)
 - [Sugar Maple](http://bl.ocks.org/tdhock/raw/28bd51a08afc2f59c85883d2abfbf444/)
 - [Table Mountain Pine](http://bl.ocks.org/tdhock/raw/8d188b04ca9aa629a3700a8055bf27dd/)
 
