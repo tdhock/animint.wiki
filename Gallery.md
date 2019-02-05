@@ -17,6 +17,10 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
+ML algos predicting species presence, with Lasso coefficients, 10-fold CV:
+- [Sugar Maple](http://bl.ocks.org/tdhock/raw/28bd51a08afc2f59c85883d2abfbf444/)
+- [Table Mountain Pine](http://bl.ocks.org/tdhock/raw/8d188b04ca9aa629a3700a8055bf27dd/)
+
 [Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) with [BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
 
 [Max margin interval regression for supervised segmentation model selection](http://bl.ocks.org/tdhock/raw/10f27e4ace80bffa10a0/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
