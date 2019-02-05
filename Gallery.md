@@ -12,6 +12,8 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
+[Full path of changepoint models and cost functions](http://bl.ocks.org/tdhock/raw/4a48f4d12fcfec9b87b6d366133c2122/), [source](https://github.com/tdhock/changepoint-data-structure/blob/master/figure-loss-small.R)
+
 [Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) with [BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
 
 [Max margin interval regression for supervised segmentation model selection](http://bl.ocks.org/tdhock/raw/10f27e4ace80bffa10a0/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
