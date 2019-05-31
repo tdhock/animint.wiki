@@ -17,6 +17,11 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
+[Generalized ROC curve maximization / ChIP-seq peak detection error curve alignment problem](http://members.cbio.mines-paristech.fr/~thocking/figure-max-auc/),
+[source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-max-auc.R)
+
+
+
 ML algos predicting species presence, with Lasso coefficients, 10-fold CV, [source](https://github.com/tdhock/species-variable-selection/blob/master/figure-batchtools-expired.R)
 - [Sugar Maple](http://bl.ocks.org/tdhock/raw/28bd51a08afc2f59c85883d2abfbf444/)
 - [Table Mountain Pine](http://bl.ocks.org/tdhock/raw/8d188b04ca9aa629a3700a8055bf27dd/)
