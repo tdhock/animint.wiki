@@ -66,6 +66,8 @@ Montreal bike data:
 
 ## complex big data examples 
 
+[GP sample selection model prediction accuracy](http://jan.ucc.nau.edu/~th798/viz/2019-08-15-GP-sample-selection/), [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-2019-08-14-animint.R)
+
 [Peaks in target interval if infeasible models are allowed](http://members.cbio.mines-paristech.fr/~thocking/figure-min-err-peaks/) [source](https://github.com/tdhock/PeakSegFPOP/blob/master/figure-min-err-peaks.R).
 
 [Max-margin supervised penalty learning for peak detection in ChIP-seq data](http://bl.ocks.org/tdhock/raw/9311ca39d643d127e04a088814c81ee1/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-large-margin.R)
