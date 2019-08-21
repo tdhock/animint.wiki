@@ -12,11 +12,10 @@ Please add links to animints (and their source code) on this page.
 
 [Full path of changepoint models and cost functions](http://bl.ocks.org/tdhock/raw/4a48f4d12fcfec9b87b6d366133c2122/), [source](https://github.com/tdhock/changepoint-data-structure/blob/master/figure-loss-small.R)
 
-
-## single selection
-
 [Minimizing area under min(FP,FN)](http://jan.ucc.nau.edu/~th798/viz/2019-08-20-min-area-under-min-fp-fn/), 
 [source](https://github.com/tdhock/feature-learning-benchmark/blob/master/figure-auc-improved-interactive.R)
+
+## single selection
 
 [Generalized ROC curve maximization / ChIP-seq peak detection error curve alignment problem](http://members.cbio.mines-paristech.fr/~thocking/figure-max-auc/),
 [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-max-auc.R)
