@@ -4,8 +4,6 @@ Please add links to animints (and their source code) on this page.
 
 [Animint tutorial pages, originally by Susan VanderPlas, with additions from other animint devs](http://tdhock.github.io/animint/)
 
-[Carson Sievert's interactive animation of baseball data](http://cpsievert.github.io/baseballR/20140818/)
-
 [Carson Sievert's strike zone expansion viz](http://baseballwithr.wordpress.com/2014/11/11/interactive-visualization-of-strike-zone-expansion-5/)
 
 [Kevin Ferris's visualization of pirate attacks](http://kferris10.github.io/AnimintBlog/Visualizing-Pirate-Attacks-in-R/)
@@ -80,6 +78,10 @@ Montreal bike data:
 [Labeled genomic windows with links to PNG images](http://cbio.ensmp.fr/~thocking/chip-seq-chunk-db/figure-splits-chunks/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-splits.R?fileviewer=file-view-default).
 
 [Climate change sensor stations](http://cbio.ensmp.fr/~thocking/animint-climate-change/index.html) [[source](https://github.com/tdhock/climate-change/blob/master/figure-stations.R)].
+
+## broken links
+
+[BROKEN: Carson Sievert's interactive animation of baseball data](http://cpsievert.github.io/baseballR/20140818/)
 
 [BROKEN: L1-regularized logistic regression model of differences in ChIP-seq profiles](http://bl.ocks.org/tdhock/raw/de0b56f50d56ed6abf96/) from https://github.com/tdhock/animint-examples/ -- 4 selectors
 
