@@ -2,7 +2,6 @@ The animation package implements [[http://vis.supstat.com/categories.html#animat
 
 | Animint          | by           | source                                                             | original                                                |
 |------------------+--------------+--------------------------------------------------------------------+-------------------------------------------------------------------|
-| [[http://kferris10.github.io/AnimintTest-medium/][Brownian motion]]  | [[https://github.com/kferris10][Kevin Ferris]] | [[https://github.com/kferris10/AnimintTest/blob/master/test-medium.R][source]] | [[https://yihui.org/animation/example/brownian-motion/][animation]]            |
 | [[http://bl.ocks.org/caijun/raw/de9e0af9f5ce2ca3fb43/][Gradient descent]] | [[https://github.com/caijun][Jun Cai]]      | [[https://github.com/caijun/AnimintTest/blob/master/test.medium.R][source]]  | [[https://yihui.org/animation/example/grad-desc/][animation]] |
 | [[http://bl.ocks.org/faizan-khan-iit/raw/2a6fa9c6c93c8fd752b9/][Lilac chaser]] | [[https://github.com/faizan-khan-iit][Faizan Uddin Fahad Khan]] | [[https://github.com/faizan-khan-iit/gsoc_animint/blob/master/R/med_vi_lilac_chaser.R][source]] | [[https://yihui.org/animation/example/vi-lilac.chaser/][animation]] |
 | [[http://bl.ocks.org/faizan-khan-iit/raw/fa3a3d71be343267c27a/][Grid illusion]] | [[https://github.com/faizan-khan-iit][Faizan Uddin Fahad Khan]] | [[https://github.com/faizan-khan-iit/gsoc_animint/blob/master/R/med_vi_grid_illusion.R][source]] | animation |
