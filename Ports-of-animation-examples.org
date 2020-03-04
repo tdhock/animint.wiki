@@ -1,4 +1,4 @@
-The animation package implements [[http://vis.supstat.com/categories.html#animation-ref][several statistical animations]], and the table below is a list of these which have been ported to Animint.
+The animation package implements [[https://yihui.org/animation/examples/][several statistical animations]], and the table below is a list of these which have been ported to Animint.
 
 | Animint          | by           | source                                                             | original                                                |
 |------------------+--------------+--------------------------------------------------------------------+-------------------------------------------------------------------|
