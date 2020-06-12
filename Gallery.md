@@ -21,10 +21,10 @@ Please add links to animints (and their source code) on this page.
 
 12 June 2020 [Labeled Optimal Partitioning algorithm](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/), [source](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/)
 
-[Generalized ROC curve maximization / ChIP-seq peak detection error curve alignment problem](http://members.cbio.mines-paristech.fr/~thocking/figure-max-auc/),
+[Generalized ROC curve maximization / 2 ChIP-seq samples peak detection error curve alignment problem](http://members.cbio.mines-paristech.fr/~thocking/figure-max-auc/),
 [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-max-auc.R)
 
-[Two generalized ROC curves for neuroblastoma data changepoint detection models](http://members.cbio.mines-paristech.fr/~thocking/figure-neuroblastomaProcessed-complex/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-complex.R)
+[Two generalized ROC curves for 8 neuroblastoma data changepoint detection problems](http://members.cbio.mines-paristech.fr/~thocking/figure-neuroblastomaProcessed-complex/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-complex.R)
 
 ML algos predicting species presence, with Lasso coefficients, 10-fold CV, [source](https://github.com/tdhock/species-variable-selection/blob/master/figure-batchtools-expired.R)
 - [Sugar Maple](http://bl.ocks.org/tdhock/raw/28bd51a08afc2f59c85883d2abfbf444/)
