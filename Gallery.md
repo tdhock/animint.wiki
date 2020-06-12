@@ -19,6 +19,8 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
+12 June 2020 [Labeled Optimal Partitioning algorithm](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/), [source](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/)
+
 [Generalized ROC curve maximization / ChIP-seq peak detection error curve alignment problem](http://members.cbio.mines-paristech.fr/~thocking/figure-max-auc/),
 [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-max-auc.R)
 
