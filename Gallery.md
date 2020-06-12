@@ -21,10 +21,14 @@ Please add links to animints (and their source code) on this page.
 
 12 June 2020 [Labeled Optimal Partitioning algorithm](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/), [source](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/)
 
-[Generalized ROC curve maximization / 2 ChIP-seq samples peak detection error curve alignment problem](http://members.cbio.mines-paristech.fr/~thocking/figure-max-auc/),
+3 Oct 2019 [AUC and AUM improves after gradient descent](http://jan.ucc.nau.edu/~th798/viz/2019-08-20-min-area-under-min-fp-fn/), [source](https://github.com/tdhock/feature-learning-benchmark/blob/master/figure-auc-improved-interactive.R)
+
+19 Aug 2019 [Some generalized ROC curves with AUC>1](http://jan.ucc.nau.edu/~th798/viz/2019-08-16-generalized-roc/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-combinations-interactive.R)
+
+19 Aug 2019 [Generalized ROC curve maximization / 2 ChIP-seq samples peak detection error curve alignment problem](http://members.cbio.mines-paristech.fr/~thocking/figure-max-auc/),
 [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-max-auc.R)
 
-[Two generalized ROC curves for 8 neuroblastoma data changepoint detection problems](http://members.cbio.mines-paristech.fr/~thocking/figure-neuroblastomaProcessed-complex/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-complex.R)
+6 June 2019 [Two generalized ROC curves for 8 neuroblastoma data changepoint detection problems](http://members.cbio.mines-paristech.fr/~thocking/figure-neuroblastomaProcessed-complex/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-complex.R)
 
 ML algos predicting species presence, with Lasso coefficients, 10-fold CV, [source](https://github.com/tdhock/species-variable-selection/blob/master/figure-batchtools-expired.R)
 - [Sugar Maple](http://bl.ocks.org/tdhock/raw/28bd51a08afc2f59c85883d2abfbf444/)
