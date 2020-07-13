@@ -19,7 +19,7 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
-12 June 2020 [Labeled Optimal Partitioning algorithm](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/), [source](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/)
+12 June 2020 [Labeled Optimal Partitioning (LOPART) algorithm](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/), [source](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/)
 
 3 Oct 2019 [AUC and AUM improves after gradient descent](http://jan.ucc.nau.edu/~th798/viz/2019-08-20-min-area-under-min-fp-fn/), [source](https://github.com/tdhock/feature-learning-benchmark/blob/master/figure-auc-improved-interactive.R)
 
