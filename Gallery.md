@@ -21,6 +21,8 @@ Please add links to animints (and their source code) on this page.
 
 12 June 2020 [Labeled Optimal Partitioning (LOPART) algorithm](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/), [source](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/)
 
+Spring 2020 [Links to interactive ROC curves for binary classification, with source code](https://github.com/tdhock/cs499-spring2020/tree/master/2020-02-18-why-roc).
+
 3 Oct 2019 [AUC and AUM improves after gradient descent](http://jan.ucc.nau.edu/~th798/viz/2019-08-20-min-area-under-min-fp-fn/), [source](https://github.com/tdhock/feature-learning-benchmark/blob/master/figure-auc-improved-interactive.R)
 
 19 Aug 2019 [Some generalized ROC curves with AUC>1](http://jan.ucc.nau.edu/~th798/viz/2019-08-16-generalized-roc/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-combinations-interactive.R)
