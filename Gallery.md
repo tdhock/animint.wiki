@@ -2,7 +2,7 @@ Please add links to animints (and their source code) on this page.
 
 ## plots with explanations
 
-[Animint2 designer manual](http://members.cbio.mines-paristech.fr/~thocking/animint2-manual/Ch02-ggplot2.html)
+[Animint2 designer manual](https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch02-ggplot2.html)
 
 [Animint tutorial pages, originally by Susan VanderPlas, with additions from other animint devs](http://tdhock.github.io/animint/)
 
@@ -19,7 +19,7 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
-12 June 2020 [Labeled Optimal Partitioning (LOPART) algorithm](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/), [source](http://members.cbio.mines-paristech.fr/~thocking/figure-candidates-interactive/)
+12 June 2020 [Labeled Optimal Partitioning (LOPART) algorithm](http://ml.nau.edu/viz/2021-07-23-LOPART-candidates/), [source](https://github.com/tdhock/LOPART-paper/blob/master/figure-candidates-interactive.R)
 
 Spring 2020 [Links to interactive ROC curves for binary classification, with source code](https://github.com/tdhock/cs499-spring2020/tree/master/2020-02-18-why-roc).
 
@@ -27,10 +27,8 @@ Spring 2020 [Links to interactive ROC curves for binary classification, with sou
 
 19 Aug 2019 [Some generalized ROC curves with AUC>1](http://jan.ucc.nau.edu/~th798/viz/2019-08-16-generalized-roc/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-combinations-interactive.R)
 
-19 Aug 2019 [Generalized ROC curve maximization / 2 ChIP-seq samples peak detection error curve alignment problem](http://members.cbio.mines-paristech.fr/~thocking/figure-max-auc/),
-[source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-max-auc.R)
-
-6 June 2019 [Two generalized ROC curves for 8 neuroblastoma data changepoint detection problems](http://members.cbio.mines-paristech.fr/~thocking/figure-neuroblastomaProcessed-complex/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-complex.R)
+19 Aug 2019 [Generalized ROC curve maximization / 2 ChIP-seq samples peak detection error curve alignment problem](http://ml.nau.edu/viz/2019-08-19-curveAlignment-aub-deriv/),
+[source](https://github.com/tdhock/max-generalized-auc#interactive-figures)
 
 ML algos predicting species presence, with Lasso coefficients, 10-fold CV, [source](https://github.com/tdhock/species-variable-selection/blob/master/figure-batchtools-expired.R)
 - [Sugar Maple](http://bl.ocks.org/tdhock/raw/28bd51a08afc2f59c85883d2abfbf444/)
@@ -50,7 +48,7 @@ ML algos predicting species presence, with Lasso coefficients, 10-fold CV, [sour
 
 [Consistency of PeakSegJoint and PeakSeg in simulated Poisson data](http://bl.ocks.org/tdhock/raw/8e19dc85274185b77965/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-consistency.R)]
 
-Demonstrations of Pruned Dynamic Programming Algorithm: [4 data](http://bl.ocks.org/tdhock/raw/cd85a86c714b5a893b82cd87aa686cfa/), [234 data](http://members.cbio.mines-paristech.fr/~thocking/figure-unconstrained-PDPA-normal-big/), [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-unconstrained-PDPA-normal.R)
+Demonstrations of Pruned Dynamic Programming Algorithm: [4 data](http://bl.ocks.org/tdhock/raw/cd85a86c714b5a893b82cd87aa686cfa/), [234 data](https://rcdata.nau.edu/genomic-ml/figure-unconstrained-PDPA-normal-big/), [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-unconstrained-PDPA-normal.R)
 
 [Demo of constrained Pruned DPA](http://bl.ocks.org/tdhock/raw/8c5dd0af533e24a893e7c5232f9bc94c/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-PeakSegPDPA-demo.R)
 
