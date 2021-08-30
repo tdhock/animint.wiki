@@ -78,7 +78,7 @@ Montreal bike data:
 
 [Max-margin supervised penalty learning for peak detection in ChIP-seq data](http://bl.ocks.org/tdhock/raw/9311ca39d643d127e04a088814c81ee1/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-large-margin.R)
 
-[Peak detection test ROC curves](http://cbio.ensmp.fr/~thocking/chip-seq-chunk-db/figure-roc-test/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-roc-test.R?fileviewer=file-view-default).
+[Peak detection test ROC curves](https://rcdata.nau.edu/genomic-ml/chip-seq-chunk-db/figure-roc-test/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-roc-test.R?fileviewer=file-view-default).
 
 [Labeled genomic windows with links to PNG images](http://cbio.ensmp.fr/~thocking/chip-seq-chunk-db/figure-splits-chunks/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-splits.R?fileviewer=file-view-default).
 
