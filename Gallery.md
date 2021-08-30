@@ -14,7 +14,7 @@ Please add links to animints (and their source code) on this page.
 
 [Full path of changepoint models and cost functions](http://bl.ocks.org/tdhock/raw/4a48f4d12fcfec9b87b6d366133c2122/), [source](https://github.com/tdhock/changepoint-data-structure/blob/master/figure-loss-small.R)
 
-[Minimizing area under min(FP,FN)](http://ml.nau.edu/viz/2019-08-20-min-area-under-min-fp-fn/), 
+3 Oct 2019 [Minimizing area under min(FP,FN), AUC and AUM improves after gradient descent](http://ml.nau.edu/viz/2019-08-20-min-area-under-min-fp-fn/), 
 [source](https://github.com/tdhock/feature-learning-benchmark/blob/master/figure-auc-improved-interactive.R)
 
 ## single selection
@@ -22,8 +22,6 @@ Please add links to animints (and their source code) on this page.
 12 June 2020 [Labeled Optimal Partitioning (LOPART) algorithm](http://ml.nau.edu/viz/2021-07-23-LOPART-candidates/), [source](https://github.com/tdhock/LOPART-paper/blob/master/figure-candidates-interactive.R)
 
 Spring 2020 [Links to interactive ROC curves for binary classification, with source code](https://github.com/tdhock/cs499-spring2020/tree/master/2020-02-18-why-roc).
-
-3 Oct 2019 [AUC and AUM improves after gradient descent](http://ml.nau.edu/viz/2019-08-20-min-area-under-min-fp-fn/), [source](https://github.com/tdhock/feature-learning-benchmark/blob/master/figure-auc-improved-interactive.R)
 
 19 Aug 2019 [Some generalized ROC curves with AUC>1](http://ml.nau.edu/viz/2019-08-16-generalized-roc/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-combinations-interactive.R)
 
