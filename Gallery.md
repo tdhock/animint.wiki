@@ -78,11 +78,11 @@ Montreal bike data:
 
 [Peak detection test ROC curves](https://rcdata.nau.edu/genomic-ml/chip-seq-chunk-db/figure-roc-test/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-roc-test.R?fileviewer=file-view-default).
 
-[Labeled genomic windows with links to PNG images](http://cbio.ensmp.fr/~thocking/chip-seq-chunk-db/figure-splits-chunks/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-splits.R?fileviewer=file-view-default).
-
 [Climate change sensor stations](http://cbio.ensmp.fr/~thocking/animint-climate-change/index.html) [[source](https://github.com/tdhock/climate-change/blob/master/figure-stations.R)].
 
 ## broken links
+
+[BROKEN: Labeled genomic windows with links to PNG images](http://cbio.ensmp.fr/~thocking/chip-seq-chunk-db/figure-splits-chunks/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-splits.R?fileviewer=file-view-default).
 
 [BROKEN: Peaks in target interval if infeasible models are allowed](http://members.cbio.mines-paristech.fr/~thocking/figure-min-err-peaks/) [source](https://github.com/tdhock/PeakSegFPOP/blob/master/figure-min-err-peaks.R).
 
