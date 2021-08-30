@@ -23,9 +23,9 @@ Please add links to animints (and their source code) on this page.
 
 Spring 2020 [Links to interactive ROC curves for binary classification, with source code](https://github.com/tdhock/cs499-spring2020/tree/master/2020-02-18-why-roc).
 
-3 Oct 2019 [AUC and AUM improves after gradient descent](http://jan.ucc.nau.edu/~th798/viz/2019-08-20-min-area-under-min-fp-fn/), [source](https://github.com/tdhock/feature-learning-benchmark/blob/master/figure-auc-improved-interactive.R)
+3 Oct 2019 [AUC and AUM improves after gradient descent](http://ml.nau.edu/viz/2019-08-20-min-area-under-min-fp-fn/), [source](https://github.com/tdhock/feature-learning-benchmark/blob/master/figure-auc-improved-interactive.R)
 
-19 Aug 2019 [Some generalized ROC curves with AUC>1](http://jan.ucc.nau.edu/~th798/viz/2019-08-16-generalized-roc/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-combinations-interactive.R)
+19 Aug 2019 [Some generalized ROC curves with AUC>1](http://ml.nau.edu/viz/2019-08-16-generalized-roc/), [source](https://github.com/tdhock/max-generalized-auc/blob/master/figure-neuroblastomaProcessed-combinations-interactive.R)
 
 19 Aug 2019 [Generalized ROC curve maximization / 2 ChIP-seq samples peak detection error curve alignment problem](http://ml.nau.edu/viz/2019-08-19-curveAlignment-aub-deriv/),
 [source](https://github.com/tdhock/max-generalized-auc#interactive-figures)
@@ -74,7 +74,7 @@ Montreal bike data:
 
 ## complex big data examples 
 
-[GP sample selection model prediction accuracy](http://jan.ucc.nau.edu/~th798/viz/2019-08-15-GP-sample-selection/), [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-2019-08-14-animint.R)
+[GP sample selection model prediction accuracy](http://ml.nau.edu/viz/2019-08-15-GP-sample-selection/), [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-2019-08-14-animint.R)
 
 [Max-margin supervised penalty learning for peak detection in ChIP-seq data](http://bl.ocks.org/tdhock/raw/9311ca39d643d127e04a088814c81ee1/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-large-margin.R)
 
