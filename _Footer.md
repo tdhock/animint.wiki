@@ -1,3 +1,1 @@
-| Animint  | by | source  | original |
-| ------------- | ------------- | ------------- | ------------- |
-| [Demonstration of the Galton Box, example 1](https://shubhammittal588.github.io/Shubham-Mittal-GSoC/Galton_box/index2.html)  | [Shubham Mittal](https://github.com/shubhammittal588)  | [Source](https://github.com/shubhammittal588/Animated_interactive_ggplots_GSoC_Tasks/blob/main/galton_box_final.R) | [Animation](https://yihui.org/animation/example/quincunx/)
+Please do not edit this footer. Instead click the Edit button in the upper right.
