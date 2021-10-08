@@ -72,6 +72,8 @@ Montreal bike data:
 
 ## complex big data examples 
 
+[Climate change sensor stations](https://rcdata.nau.edu/genomic-ml/animint-climate-change/) [[source](https://github.com/tdhock/climate-change/blob/master/figure-stations.R)].
+
 [GP sample selection model prediction accuracy](http://ml.nau.edu/viz/2019-08-15-GP-sample-selection/), [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-2019-08-14-animint.R)
 
 [Max-margin supervised penalty learning for peak detection in ChIP-seq data](http://bl.ocks.org/tdhock/raw/9311ca39d643d127e04a088814c81ee1/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-large-margin.R)
@@ -79,8 +81,6 @@ Montreal bike data:
 [Peak detection test ROC curves](https://rcdata.nau.edu/genomic-ml/chip-seq-chunk-db/figure-roc-test/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-roc-test.R?fileviewer=file-view-default).
 
 ## broken links
-
-[BROKEN: Climate change sensor stations](http://cbio.ensmp.fr/~thocking/animint-climate-change/index.html) [[source](https://github.com/tdhock/climate-change/blob/master/figure-stations.R)].
 
 [BROKEN: Labeled genomic windows with links to PNG images](http://cbio.ensmp.fr/~thocking/chip-seq-chunk-db/figure-splits-chunks/) [source](https://bitbucket.org/mugqic/chip-seq-paper/src/5dcc0138435259686fad3844a94f444c9d8c5949/figure-splits.R?fileviewer=file-view-default).
 
