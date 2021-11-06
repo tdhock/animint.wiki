@@ -19,6 +19,8 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
+5 Nov 2021 [AUM/AUC computation for simple real data set with non-monotonic changepoint detection error functions](http://bl.ocks.org/tdhock/raw/de3979318d5255dd6e21ff907e2f3fb4/).
+
 12 June 2020 [Labeled Optimal Partitioning (LOPART) algorithm](http://ml.nau.edu/viz/2021-07-23-LOPART-candidates/), [source](https://github.com/tdhock/LOPART-paper/blob/master/figure-candidates-interactive.R)
 
 Spring 2020 [Links to interactive ROC curves for binary classification, with source code](https://github.com/tdhock/cs499-spring2020/tree/master/2020-02-18-why-roc).
