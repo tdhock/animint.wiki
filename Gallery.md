@@ -19,6 +19,8 @@ Please add links to animints (and their source code) on this page.
 
 ## single selection
 
+2 Feb 2022 [Gradient descent for regression](http://ml.nau.edu/viz/2022-02-02-gradient-descent-regression/)
+
 5 Nov 2021 [AUM/AUC computation for simple real data set with non-monotonic changepoint detection error functions](http://bl.ocks.org/tdhock/raw/e3f56fa419a6638f943884a3abe1dc0b/).
 
 12 June 2020 [Labeled Optimal Partitioning (LOPART) algorithm](http://ml.nau.edu/viz/2021-07-23-LOPART-candidates/), [source](https://github.com/tdhock/LOPART-paper/blob/master/figure-candidates-interactive.R)
