@@ -4,6 +4,8 @@ Please add links to animints (and their source code) on this page.
 
 [Animint2 designer manual](https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch02-ggplot2.html)
 
+[Figures from animint JCGS paper](https://rcdata.nau.edu/genomic-ml/public_html/animint-paper-figures/)
+
 [Animint tutorial pages, originally by Susan VanderPlas, with additions from other animint devs](http://tdhock.github.io/animint/)
 
 [Carson Sievert's strike zone expansion viz](http://baseballwithr.wordpress.com/2014/11/11/interactive-visualization-of-strike-zone-expansion-5/)
