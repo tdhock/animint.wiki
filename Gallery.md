@@ -72,7 +72,7 @@ Montreal bike data:
 
 | software | designer | published | notes |
 |----------|----------|-----------|-------|
-| Animint  | [Toby Dylan Hocking](https://github.com/tdhock) | [Jan 2016](http://bl.ocks.org/tdhock/raw/b79641a2f5dcc46d1ca0/)  |map + accidents + counters |
+| Animint [source](https://github.com/tdhock/montreal-velos)  | [Toby Dylan Hocking](https://github.com/tdhock) | [Jan 2016](http://bl.ocks.org/tdhock/raw/b79641a2f5dcc46d1ca0/)  |map + accidents + counters |
 | Animint  | [Toby Dylan Hocking](https://github.com/tdhock) | [Oct 2014](http://bl.ocks.org/tdhock/raw/ccd2c65933631f454c09/)  |select multiple counter locations |
 | Tableau  | [Roberto Rocha](https://github.com/robroc) | [Nov 2011](http://www.montrealgazette.com/news/bike-traffic/index.html) |  select single location |
 
