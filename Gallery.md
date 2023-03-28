@@ -34,25 +34,25 @@ Spring 2020 [Links to interactive ROC curves for binary classification, with sou
 19 Aug 2019 [Generalized ROC curve maximization / 2 ChIP-seq samples peak detection error curve alignment problem](http://ml.nau.edu/viz/2019-08-19-curveAlignment-aub-deriv/),
 [source](https://github.com/tdhock/max-generalized-auc#interactive-figures)
 
-ML algos predicting species presence, with Lasso coefficients, 10-fold CV, [source](https://github.com/tdhock/species-variable-selection/blob/master/figure-batchtools-expired.R)
-- [Sugar Maple](http://bl.ocks.org/tdhock/raw/28bd51a08afc2f59c85883d2abfbf444/)
-- [Table Mountain Pine](http://bl.ocks.org/tdhock/raw/8d188b04ca9aa629a3700a8055bf27dd/)
+ML algos predicting species presence, with Lasso coefficients, 10-fold CV, 
+- [Sugar Maple](http://bl.ocks.org/tdhock/raw/28bd51a08afc2f59c85883d2abfbf444/) [source](https://github.com/tdhock/species-variable-selection/blob/master/figure-batchtools-expired.R)
+- [Table Mountain Pine](http://bl.ocks.org/tdhock/raw/8d188b04ca9aa629a3700a8055bf27dd/) [source](https://github.com/tdhock/species-variable-selection/blob/master/figure-batchtools-expired.R)
 
-[Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) with [BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
+[Maximum likelihood Gaussian segmentation model selection](http://bl.ocks.org/tdhock/raw/2b029fe9abc8eb300f9f/) [source](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R) with [BIC](http://bl.ocks.org/tdhock/raw/43ac9c6be9188dcb02a7/) from [source](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
 
-[Max margin interval regression for supervised segmentation model selection](http://bl.ocks.org/tdhock/raw/10f27e4ace80bffa10a0/) from [animint/inst/examples/intreg.R](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
+[Max margin interval regression for supervised segmentation model selection](http://bl.ocks.org/tdhock/raw/10f27e4ace80bffa10a0/) from [source](https://github.com/tdhock/animint/blob/master/inst/examples/intreg.R).
 
-[Learned penalty function vs BIC](http://bl.ocks.org/tdhock/raw/eee5fd673c258ae554702d9c7c60f69b/) from [change-tutorial/figure-regression-interactive-some.R](https://github.com/tdhock/change-tutorial/blob/master/figure-regression-interactive-some.R).
+[Learned penalty function vs BIC](http://bl.ocks.org/tdhock/raw/eee5fd673c258ae554702d9c7c60f69b/) from [source](https://github.com/tdhock/change-tutorial/blob/master/figure-regression-interactive-some.R).
 
-[Data viz with 206 selectors](http://bl.ocks.org/tdhock/raw/cfc5d67636ee76d42be0/) of [PeakSegJoint](https://github.com/tdhock/PeakSegJoint) model on [chunk1 of the PeakSegDP exampleData set](https://github.com/tdhock/PeakSegDP/tree/master/inst/exampleData) [[source](https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R)].
+[Data viz with 206 selectors](http://bl.ocks.org/tdhock/raw/cfc5d67636ee76d42be0/) [source](https://github.com/tdhock/animint-examples/blob/master/examples/PSJ.R) of [PeakSegJoint](https://github.com/tdhock/PeakSegJoint) model on [chunk1 of the PeakSegDP exampleData set](https://github.com/tdhock/PeakSegDP/tree/master/inst/exampleData).
 
 [Cost/slack minimization over all feature thresholds, for building max margin interval tree models](http://bl.ocks.org/tdhock/raw/105352ef496c22a80aea7c326b64c0a3/) [source](https://github.com/tdhock/mmit-paper/blob/master/figure-penaltyLearning.R)
 
-[PeakSegJoint heuristic segmentation algorithm demonstration](http://bl.ocks.org/tdhock/raw/aef616ba22fee33e82f5/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-heuristic-algo.R)].
+[PeakSegJoint heuristic segmentation algorithm demonstration](http://bl.ocks.org/tdhock/raw/aef616ba22fee33e82f5/) [source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-heuristic-algo.R).
 
-[Consistency of PeakSegJoint and PeakSeg in simulated Poisson data](http://bl.ocks.org/tdhock/raw/8e19dc85274185b77965/) [[source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-consistency.R)]
+[Consistency of PeakSegJoint and PeakSeg in simulated Poisson data](http://bl.ocks.org/tdhock/raw/8e19dc85274185b77965/) [source](https://github.com/tdhock/PeakSegJoint-paper/blob/master/figure-consistency.R)
 
-Demonstrations of Pruned Dynamic Programming Algorithm: [4 data](http://bl.ocks.org/tdhock/raw/cd85a86c714b5a893b82cd87aa686cfa/), [234 data](https://rcdata.nau.edu/genomic-ml/figure-unconstrained-PDPA-normal-big/), [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-unconstrained-PDPA-normal.R)
+Demonstrations of Pruned Dynamic Programming Algorithm: [4 data](http://bl.ocks.org/tdhock/raw/cd85a86c714b5a893b82cd87aa686cfa/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-unconstrained-PDPA-normal.R), [234 data](https://rcdata.nau.edu/genomic-ml/figure-unconstrained-PDPA-normal-big/), [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-unconstrained-PDPA-normal.R)
 
 [Demo of constrained Pruned DPA](http://bl.ocks.org/tdhock/raw/8c5dd0af533e24a893e7c5232f9bc94c/) [source](https://github.com/tdhock/PeakSegFPOP-paper/blob/master/figure-PeakSegPDPA-demo.R)
 
@@ -64,21 +64,21 @@ Demonstrations of Pruned Dynamic Programming Algorithm: [4 data](http://bl.ocks.
 
 [WorldBank data viz for Animint paper](http://bl.ocks.org/tdhock/raw/8ce47eebb3039263878f/), [source](https://github.com/tdhock/animint/blob/master/inst/examples/WorldBank-paper.R).
 
-[breakpoints select multiple segmentation models](http://bl.ocks.org/tdhock/raw/3eac15baba6460aa9b91/)
+[breakpoints select multiple segmentation models](http://bl.ocks.org/tdhock/raw/3eac15baba6460aa9b91/) [source](https://github.com/tdhock/animint2/blob/4b1049bc1d8ee8dbd78b31f52a5863496fae5931/inst/examples/breakpoints.R)
 
-[Tornado select multiple states](http://bl.ocks.org/tdhock/raw/8495cd5164a38c360ee1/)
+[Tornado select multiple states](http://bl.ocks.org/tdhock/raw/8495cd5164a38c360ee1/) [source](https://rcdata.nau.edu/genomic-ml/public_html/animint-paper-figures/)
 
 Montreal bike data:
 
 | software | designer | published | notes |
 |----------|----------|-----------|-------|
-| Animint [source](https://github.com/tdhock/montreal-velos)  | [Toby Dylan Hocking](https://github.com/tdhock) | [Jan 2016](http://bl.ocks.org/tdhock/raw/b79641a2f5dcc46d1ca0/)  |map + accidents + counters |
-| Animint  | [Toby Dylan Hocking](https://github.com/tdhock) | [Oct 2014](http://bl.ocks.org/tdhock/raw/ccd2c65933631f454c09/)  |select multiple counter locations |
+| Animint [source](https://github.com/tdhock/montreal-velos)  | [Toby Dylan Hocking](https://github.com/tdhock) | [Jan 2016](http://bl.ocks.org/tdhock/raw/b79641a2f5dcc46d1ca0/) [source](https://github.com/tdhock/montreal-velos/blob/2e4878295cf5886061b781e5eba018d275bdfd74/figure-timeseries.R) |map + accidents + counters |
+| Animint  | [Toby Dylan Hocking](https://github.com/tdhock) | [Oct 2014](http://bl.ocks.org/tdhock/raw/ccd2c65933631f454c09/) [source](https://github.com/tdhock/montreal-velos/blob/2e4878295cf5886061b781e5eba018d275bdfd74/figure-timeseries.R) |select multiple counter locations |
 | Tableau  | [Roberto Rocha](https://github.com/robroc) | [Nov 2011](http://www.montrealgazette.com/news/bike-traffic/index.html) |  select single location |
 
 ## complex big data examples 
 
-[Climate change sensor stations](https://rcdata.nau.edu/genomic-ml/animint-climate-change/) [[source](https://github.com/tdhock/climate-change/blob/master/figure-stations.R)].
+[Climate change sensor stations](https://rcdata.nau.edu/genomic-ml/animint-climate-change/) [source](https://github.com/tdhock/climate-change/blob/master/figure-stations.R).
 
 [GP sample selection model prediction accuracy](http://ml.nau.edu/viz/2019-08-15-GP-sample-selection/), [source](https://github.com/tdhock/neuroblastoma-data/blob/master/figure-2019-08-14-animint.R)
 
@@ -94,8 +94,10 @@ Montreal bike data:
 
 [BROKEN: Carson Sievert's interactive animation of baseball data](http://cpsievert.github.io/baseballR/20140818/)
 
-[BROKEN: L1-regularized logistic regression model of differences in ChIP-seq profiles](http://bl.ocks.org/tdhock/raw/de0b56f50d56ed6abf96/) from https://github.com/tdhock/animint-examples/ -- 4 selectors
+[BROKEN: L1-regularized logistic regression model of differences in ChIP-seq profiles](http://bl.ocks.org/tdhock/raw/de0b56f50d56ed6abf96/) from [source](https://github.com/tdhock/animint-examples/) -- 4 selectors
 
-[BROKEN: Comparison of test error of 3 ChIP-seq peak detection algorithms](http://bl.ocks.org/tdhock/raw/68597d86d31ce9e013d0/) -- 3 selectors, 5 plots. [Other version with colored ROC curves and 6 plots](http://cbio.ensmp.fr/~thocking/figure-dp-peaks-interactive/index.html).
+[BROKEN: Comparison of test error of 3 ChIP-seq peak detection algorithms](http://bl.ocks.org/tdhock/raw/68597d86d31ce9e013d0/) [source](https://github.com/tdhock/PeakSeg-paper/blob/master/figure-dp-peaks-interactive.R)
 
 [BROKEN: Differentially methylated regions, 4 selectors](http://bl.ocks.org/tdhock/raw/792c1633e2a5323d4192/)
+
+[gene expression time series analysis](https://rcdata.nau.edu/genomic-ml/public_html/data/figure-RNAseq/) [source](https://github.com/tdhock/derek-differential/blob/master/figure-RNAseq.R)
